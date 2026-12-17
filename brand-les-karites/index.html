@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>منتجات ليه كاريته في مصر — مقارنة أسعار | بكام؟</title>
-<meta name="description" content="منتجات ليه كاريته في مصر (شامبو): ١ منتجًا بنقارن سعرها في ٦ متاجر، وآخر فحص ١٧ ديسمبر ٢٠٢٦.">
+<meta name="description" content="منتجات ليه كاريته في مصر (شامبو): ٠ منتجًا بنقارن سعرها في ٦ متاجر، وآخر فحص ١٧ ديسمبر ٢٠٢٦.">
 <link rel="canonical" href="https://cosmeticsprices-source.github.io/brand-les-karites/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="منتجات ليه كاريته في مصر — مقارنة أسعار | بكام؟">
-<meta property="og:description" content="منتجات ليه كاريته في مصر (شامبو): ١ منتجًا بنقارن سعرها في ٦ متاجر، وآخر فحص ١٧ ديسمبر ٢٠٢٦.">
+<meta property="og:description" content="منتجات ليه كاريته في مصر (شامبو): ٠ منتجًا بنقارن سعرها في ٦ متاجر، وآخر فحص ١٧ ديسمبر ٢٠٢٦.">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:site_name" content="بكام؟">
 <meta name="google-site-verification" content="iIU1ueAmrc5RWq-it-5Cl3JJLExoqnkwXz8AgLjLi7o">
@@ -126,7 +126,7 @@ bdi{unicode-bidi:isolate}
 <p class="crumb"><a href="/">بكام؟<span class="dash" aria-hidden="true"></span></a></p>
 <nav class="site" aria-label="صفحات الموقع"><a href="/">دوّر على سعر</a><a href="/brands/">الماركات</a></nav>
 <div class="group"><div class="glabel">ماركة</div><h1>ليه كاريته</h1>
-<p class="intro">بنشوف ١ منتجًا من ليه كاريته في المتاجر اللي بنتابعها، بس مفيش سعر متاح لهم دلوقتي. أول ما السعر يظهر هنكتبه بتاريخه.</p>
+<p class="intro">بنشوف ٠ منتجًا من ليه كاريته في المتاجر اللي بنتابعها، بس مفيش سعر متاح لهم دلوقتي. أول ما السعر يظهر هنكتبه بتاريخه.</p>
 <div class="search" style="margin-top:16px"><label for="q" class="glabel">اكتب اسم المنتج أو الماركة</label>
 <input id="q" type="search" autocomplete="off" placeholder="دوّر جوه ليه كاريته"></div>
 <div class="bar"><span class="count" id="count">٠ نتيجة، مرتبة من الأرخص</span></div>
@@ -187,7 +187,7 @@ bdi{unicode-bidi:isolate}
     return records.filter(function(r){
       if(needle && (r.nameNorm||'').indexOf(needle) === -1) return false;
       if(state.cat !== 'الكل' && r.cat !== state.cat) return false;
-      if(state.concern !== 'الكل' && (' ' + (r.concerns||'') + ' ').indexOf(' ' + state.concern + ' ') === -1) return false;
+      if(state.concern !== 'الكل' && (r.concerns||'').split('|').indexOf(state.concern) === -1) return false;
       if(state.store !== 'الكل' && (' ' + (r.stores||'') + ' ').indexOf(' ' + state.store + ' ') === -1) return false;
       return true;
     });
