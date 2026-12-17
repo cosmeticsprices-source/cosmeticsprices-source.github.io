@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cosmeticsprices-source.github.io/sitemap.xml
