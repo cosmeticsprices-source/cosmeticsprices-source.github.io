@@ -12,7 +12,9 @@
 <meta property="og:locale" content="ar_EG">
 <meta property="og:site_name" content="بكام؟">
 <meta name="google-site-verification" content="iIU1ueAmrc5RWq-it-5Cl3JJLExoqnkwXz8AgLjLi7o">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "أسعار إفري ستراند في مصر", "url": "https://cosmeticsprices-source.github.io/brand-every-strand/", "mainEntity": {"@type": "ItemList", "numberOfItems": 1, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ملمع شعر إفري ستراند بالأركان والمكاديميا 177 مل", "url": "https://cosmeticsprices-source.github.io/p-444/"}]}}</script><script>(function(){function fire(a){try{if(typeof gtag!=="function")return;gtag("event","store_click",{store:a.getAttribute("data-store")||"",product_id:a.getAttribute("data-product")||"",link_url:a.href,transport_type:"beacon"});}catch(e){}}document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[data-store]"):null;if(a)fire(a);},true);})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "أسعار إفري ستراند في مصر", "url": "https://cosmeticsprices-source.github.io/brand-every-strand/", "mainEntity": {"@type": "ItemList", "numberOfItems": 1, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ملمع شعر إفري ستراند بالأركان والمكاديميا 177 مل", "url": "https://cosmeticsprices-source.github.io/p-444/"}]}}</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-0000000000"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0000000000');</script>
+<script>(function(){function fire(a){try{if(typeof gtag!=="function")return;gtag("event","store_click",{store:a.getAttribute("data-store")||"",product_id:a.getAttribute("data-product")||"",store_position:parseInt(a.getAttribute("data-position")||"0",10),link_url:a.href,transport_type:"beacon"});}catch(e){}}document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[data-store]"):null;if(a)fire(a);},true);})();</script>
 
 <style>
 :root{--ink:#1c1a19;--ink2:#6b6560;--ink3:#6b6560;--line:#e6e0db;--page:#f4efec;--rose:#0b6f66;
@@ -136,7 +138,7 @@ bdi{unicode-bidi:isolate}
 <button type="button" class="btn" id="more" hidden>اعرض ٦٠ كمان</button>
 </div>
 <div class="group"><div class="links"><a class="lbtn" href="/brands/">كل الماركات</a><a class="lbtn ghost" href="/">رجوع للبحث</a></div></div>
-<p class="closing"><b>بكام؟</b> — أسعار العناية بالبشرة والشعر في مصر. الأسعار من صفحات المنتجات أو كتالوجات المتاجر نفسها في ١٧ ديسمبر ٢٠٢٦.</p>
+<p class="closing"><b>بكام؟</b> — أسعار العناية بالبشرة والشعر في مصر. الأسعار من صفحات المنتجات أو كتالوجات المتاجر نفسها في ١٧ ديسمبر ٢٠٢٦.</p><p class="ganote">الموقع بيستخدم جوجل أناليتكس عشان يعرف أي روابط المتاجر اللي بتتفتح.</p>
 <script>
 (function(){
   var list = document.getElementById('results');
@@ -148,6 +150,12 @@ bdi{unicode-bidi:isolate}
   var STEP = __STEP__;
   var state = {cat:'الكل', store:'الكل', concern:'الكل', sort:'الأرخص أولًا', shown:STEP};
   var records = null, pending = null;
+  var searchTimer = null, lastTerm = null;
+  function fireSearch(term, n){
+    try{ if(typeof gtag !== 'function') return;
+      gtag('event','site_search',{search_term:term,result_count:n,transport_type:'beacon'});
+    }catch(e){}
+  }
   function normText(t){
     t = (t||'').toLowerCase().replace(/[ً-ْٰ]/g,'');
     t = t.replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ئ/g,'ي').replace(/ؤ/g,'و').replace(/ة/g,'ه');
@@ -209,7 +217,21 @@ bdi{unicode-bidi:isolate}
       if(more) more.hidden = rows.length <= state.shown;
     });
   }
-  if(input) input.addEventListener('input', function(){ state.shown = STEP; render(); });
+  if(input) input.addEventListener('input', function(){
+    state.shown = STEP; render();
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      var term = (input.value || '').trim();
+      if(!term){ lastTerm = null; return; }
+      if(term === lastTerm) return;
+      ensure().then(function(){
+        if(!records) return;
+        var n = filtered().length;
+        lastTerm = term;
+        fireSearch(term, n);
+      });
+    }, 800);
+  });
   [].forEach.call(document.querySelectorAll('[data-set]'), function(btn){
     btn.addEventListener('click', function(){
       var key = btn.dataset.set, value = btn.dataset.value;
