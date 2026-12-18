@@ -38,12 +38,14 @@ a{color:inherit}
 .dash{display:inline-block;width:.155em;height:1.03em;background:#0d7a6f;border-radius:1px;margin-inline-start:.345em;vertical-align:-.15em}
 h1,h2,h3,.gh{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:800}
 h1.logo,.crumb a{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:900}
-.pr,.mp bdi{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:900}
-.tag,.stores .sp,.res-best .st{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700}
+.pr,.mp bdi{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700}
+.tag,.stores .sp{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700}
+.res-best .st{font-weight:500}
 nav.site a,.glabel,.fact,.sub{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:500}
 h1{font-size:31px;line-height:1.2;margin:0 0 6px;font-weight:800;color:var(--plum);letter-spacing:-.2px}
-@media(min-width:768px){h1{font-size:40px}h1.logo{font-size:58px}}
-h1.logo{font-weight:900;font-size:34px}
+@media(min-width:768px){h1{font-size:40px}}
+h1.logo{font-weight:900;font-size:58px}
+@media(max-width:767px){h1.logo{font-size:34px}}
 .sub{margin:0 0 10px;font-size:15px;color:#6b6560;line-height:1.6}
 .fact{margin:0 0 14px;color:var(--ink2);font-size:13px;font-weight:700;background:#faf7f4;border:2px solid var(--line);
 display:inline-block;padding:6px 12px;border-radius:999px}
@@ -82,7 +84,7 @@ display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;box-shado
 .res-sub{margin:3px 0 0;font-size:12px;color:var(--ink2);line-height:1.6}
 .res-best{margin:10px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
 .res-best .lb{font-size:12px;color:var(--rose-2);background:var(--soft);padding:3px 8px;border-radius:999px;font-weight:700}
-.res-best .pr{font-size:23px;font-weight:900;color:var(--rose);font-variant-numeric:tabular-nums}
+.res-best .pr{font-size:23px;font-weight:700;color:var(--rose);font-variant-numeric:tabular-nums}
 .res-best .st{font-size:14px;font-weight:700;color:var(--ink)}
 .stores{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
 .stores li{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:#fff}
