@@ -221,8 +221,11 @@ bdi{unicode-bidi:isolate}
   }
   function filtered(){
     var needle = normText(input ? input.value : '');
+    // every word in the query must appear in the name, in any order: people type
+    // «بوبانا لوشن» for «لوشن جسم بوبانا», and a phrase match told them we had nothing
+    var words = needle ? needle.split(' ').filter(function(w){ return w.length > 0; }) : [];
     return records.filter(function(r){
-      if(needle && (r.nameNorm||'').indexOf(needle) === -1) return false;
+      if(words.length && !words.every(function(w){ return (r.nameNorm||'').indexOf(w) !== -1; })) return false;
       if(state.cat !== 'الكل' && r.cat !== state.cat) return false;
       if(state.concern !== 'الكل' && (r.concerns||'').split('|').indexOf(state.concern) === -1) return false;
       if(state.store !== 'الكل' && (' ' + (r.stores||'') + ' ').indexOf(' ' + state.store + ' ') === -1) return false;
