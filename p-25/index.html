@@ -25,7 +25,7 @@
 @font-face{font-family:'Noto Sans Arabic';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/sans-arabic.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;}
 @font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 :root{--ink:#1c1a19;--ink2:#6b6560;--ink3:#6b6560;--line:#e6e0db;--page:#f4efec;--rose:#0b6f66;
---rose-2:#085a52;--plum:#1c1a19;--soft:#e8f1ef;--soft2:#faf7f4;--gold:#8A5A00;--ok:#0b6f66}
+--plum:#1c1a19;--soft:#e8f1ef;--soft2:#faf7f4;--gold:#8A5A00;--ok:#0b6f66}
 *{box-sizing:border-box}
 html,body{margin:0;color:var(--ink);font-family:"Noto Sans Arabic",Inter,"Segoe UI",Tahoma,Arial,sans-serif;font-weight:400;
 background:
@@ -38,7 +38,9 @@ a{color:inherit}
 .dash{display:inline-block;width:.155em;height:1.03em;background:#0d7a6f;border-radius:1px;margin-inline-start:.345em;vertical-align:-.15em}
 h1,h2,h3,.gh{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:800}
 h1.logo,.crumb a{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:900}
-.pr,.mp bdi{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:900}
+.crumb a{font-size:21px}
+.pr{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:900}
+.mp bdi{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700}
 .tag,.stores .sp{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700}
 nav.site a,.glabel,.fact,.sub{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:500}
 h1{font-size:31px;line-height:1.2;margin:0 0 6px;font-weight:800;color:var(--plum);letter-spacing:-.2px}
@@ -79,10 +81,10 @@ display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;box-shado
 .res-thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .res-body{min-width:0}
 .res-name{display:block;font-size:15px;font-weight:700;line-height:1.5;text-decoration:none;color:var(--ink)}
-.res-name:hover{color:var(--rose-2);text-decoration:underline}
+.res-name:hover{color:#0b6f66;text-decoration:underline}
 .res-sub{margin:3px 0 0;font-size:12px;color:var(--ink2);line-height:1.6}
 .res-best{margin:10px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
-.res-best .lb{font-size:12px;color:var(--rose-2);background:var(--soft);padding:3px 8px;border-radius:999px;font-weight:700}
+.res-best .lb{font-size:12px;color:#6b6560;background:var(--soft);padding:3px 8px;border-radius:999px;font-weight:700}
 .res-best .pr{font-size:23px;font-weight:900;color:#0b6f66;font-variant-numeric:tabular-nums}
 .res-best .st{font-size:14px;font-weight:500;color:var(--ink)}
 .stores{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
@@ -92,7 +94,7 @@ display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;box-shado
 .stores li.best{border-color:#cfe3df;background:var(--soft)}
 .stores li.best .sp{color:var(--rose)}
 .stores .tag{font-size:11px;color:var(--rose);background:var(--soft);border-radius:999px;padding:2px 8px;font-weight:700}
-.stores .lk{margin-inline-start:auto;font-size:12px;color:var(--rose-2);text-decoration:underline;text-underline-offset:2px}
+.stores .lk{margin-inline-start:auto;font-size:12px;color:#0b6f66;text-decoration:underline;text-underline-offset:2px}
 .stores .dt{flex-basis:100%;font-size:11px;color:var(--ink3);display:flex;flex-wrap:wrap;align-items:center;gap:4px}
 .stores .ok{color:var(--rose);font-weight:700;margin-inline-start:2px;font-size:12px}
 .stores .stale{font-style:normal;font-size:11px;color:#8A5A00;background:#FBF0DC;border-radius:999px;padding:1px 7px;white-space:nowrap}
@@ -106,8 +108,12 @@ display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;box-shado
 .missing-line{margin:8px 0 0;font-size:12px;color:var(--ink2);line-height:1.6}
 .checked{margin:8px 0 0;font-size:12px;color:var(--ink2)}
 .checked .ok{color:var(--rose);font-weight:700}
-.checked.big{font-size:13px;color:var(--rose-2);font-weight:700;margin-top:12px}
+.checked.big{font-size:13px;color:#6b6560;font-weight:700;margin-top:12px}
 .hero{margin:10px 0 14px}
+.hero-price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:2px 0 14px}
+.hero-price .hpr{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:900;font-size:34px;color:#0b6f66;font-variant-numeric:tabular-nums}
+.hero-price .hcur{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700;font-size:20px;color:#0b6f66}
+.hero-price .hst{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:500;font-size:15px;color:#6b6560}
 .hero-img{display:block;width:100%;max-width:340px;border-radius:22px;overflow:hidden;background:var(--soft2)}
 .hero-img img{width:100%;height:auto;display:block;aspect-ratio:1/1;object-fit:cover}
 .brand-strip{display:flex;flex-wrap:wrap;gap:8px}
@@ -131,7 +137,8 @@ display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;box-shado
 .map{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:7px;font-size:13px;line-height:1.5}
 @media(min-width:768px){.map{grid-template-columns:1fr 1fr}}
 .map a{color:var(--ink2);text-decoration:underline;text-underline-offset:2px}
-.closing{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:#a8a29d;line-height:1.7}
+.closing{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:#6b6560;line-height:1.7}
+.closing b{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:400}
 .cur{font-weight:600}
 .cur-big{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700;color:#0b6f66}
 .ganote{margin:8px 0 0;font-size:12px;color:var(--ink3);line-height:1.6}
@@ -149,6 +156,7 @@ bdi{unicode-bidi:isolate}
 <p class="crumb"><a href="/">بكام؟<span class="dash" aria-hidden="true"></span></a></p>
 <nav class="site" aria-label="صفحات الموقع"><a href="/">دوّر على سعر</a><a href="/brands/">الماركات</a></nav>
 <div class="group"><div class="glabel">نيفيا · العناية بالبشرة · 150ml</div><h1>غسول وجه نيفيا للبشرة المختلطة 150 مل</h1>
+<p class="hero-price"><bdi class="hpr">235</bdi><span class="hcur"> جنيه</span> <span class="hst">في جوميا</span></p>
 <div class="hero"><a class="hero-img" href="/p-25/" aria-hidden="true" tabindex="-1"><img src="/img/25.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></a></div>
 <p class="intro">أرخص مكان تشتري منه غسول وجه نيفيا للبشرة المختلطة 150 مل من نيفيا هو جوميا بـ235 ج.م. تحت هتلاقي سعر كل متجر جانب بعض، وآخر فحص للأسعار ١٨ ديسمبر ٢٠٢٦.</p>
 <ul class="stores"><li class="best"><span class="sn">جوميا</span><span class="sp"><bdi>235</bdi> <span class="cur">ج.م</span></span><span class="tag">الأرخص</span><span class="tag aff">عمولة</span><a class="lk aff" href="https://jmia.io/m420xJ5" rel="nofollow noopener" target="_blank" data-store="jumia" data-product="25" data-position="1">افتح الصفحة</a><span class="dt">آخر فحص: ١٨ ديسمبر ٢٠٢٦ <span class="ok" role="img" aria-label="السعر اتأكد النهاردة">&#10003;</span></span></li><li class="oos"><span class="sn">10.8</span><span class="sp"><s><bdi>162</bdi> <span class="cur">ج.م</span></s></span><span class="tag oostag">غير متوفر</span><a class="lk" href="https://10point8.com/product/nivea-face-wash-cleanser-purifying-cleansing-combination-skin-150ml/" rel="nofollow noopener" target="_blank" data-store="108" data-product="25" data-position="0">افتح الصفحة</a><span class="dt">آخر فحص: ١٨ ديسمبر ٢٠٢٦ <span class="ok" role="img" aria-label="السعر اتأكد النهاردة">&#10003;</span></span></li><li class="missing"><span class="sn">نون</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">سيف</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">العزبي</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">أوكسجين</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">الصيدلية</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">إيفا شوب</span><span class="sp">المتجر مش بيبيعه</span></li></ul><p class="affnote">المتاجر اللي عليها «عمولة» بناخد منها نسبة لما تشتري منها، والسعر اللي بتدفعه مش بيتغير.</p>
