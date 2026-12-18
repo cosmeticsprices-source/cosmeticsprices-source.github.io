@@ -22,8 +22,8 @@
 <style>
 @font-face{font-family:'Noto Kufi Arabic';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/kufi-arabic.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;}
 @font-face{font-family:'Noto Kufi Arabic';font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/kufi-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'Noto Sans Arabic';font-style:normal;font-weight:600 800;font-display:swap;src:url(/fonts/sans-arabic.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;}
-@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Noto Sans Arabic';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/sans-arabic.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 :root{--ink:#1c1a19;--ink2:#6b6560;--ink3:#6b6560;--line:#e6e0db;--page:#f4efec;--rose:#0b6f66;
 --rose-2:#085a52;--plum:#1c1a19;--soft:#e8f1ef;--soft2:#faf7f4;--gold:#8A5A00;--ok:#0b6f66}
 *{box-sizing:border-box}
@@ -38,7 +38,7 @@ a{color:inherit}
 .dash{display:inline-block;width:.155em;height:1.03em;background:#0d7a6f;border-radius:1px;margin-inline-start:.345em;vertical-align:-.15em}
 h1,h2,h3,.gh{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:800}
 h1.logo,.crumb a{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:900}
-.pr,.mp bdi{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700}
+.pr,.mp bdi{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:900}
 .tag,.stores .sp{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700}
 nav.site a,.glabel,.fact,.sub{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:500}
 h1{font-size:31px;line-height:1.2;margin:0 0 6px;font-weight:800;color:var(--plum);letter-spacing:-.2px}
@@ -83,7 +83,7 @@ display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;box-shado
 .res-sub{margin:3px 0 0;font-size:12px;color:var(--ink2);line-height:1.6}
 .res-best{margin:10px 0 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px}
 .res-best .lb{font-size:12px;color:var(--rose-2);background:var(--soft);padding:3px 8px;border-radius:999px;font-weight:700}
-.res-best .pr{font-size:23px;font-weight:700;color:var(--rose);font-variant-numeric:tabular-nums}
+.res-best .pr{font-size:23px;font-weight:900;color:#0b6f66;font-variant-numeric:tabular-nums}
 .res-best .st{font-size:14px;font-weight:500;color:var(--ink)}
 .stores{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
 .stores li{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:#fff}
@@ -133,6 +133,7 @@ display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;box-shado
 .map a{color:var(--ink2);text-decoration:underline;text-underline-offset:2px}
 .closing{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:#a8a29d;line-height:1.7}
 .cur{font-weight:600}
+.cur-big{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700;color:#0b6f66}
 .ganote{margin:8px 0 0;font-size:12px;color:var(--ink3);line-height:1.6}
 .tag.aff{background:#eef4f2;color:#0b6f66;border:1px solid #cfe0dc}
 .lk.aff{background:#0b6f66;color:#fff;border-color:#0b6f66}
@@ -155,7 +156,7 @@ bdi{unicode-bidi:isolate}
 <div class="note" style="margin-top:14px"><b>السعر النهائي وقت الدفع</b><p>كل سعر هنا آخر سعر شفناه على صفحة المتجر، وجنب كل متجر تاريخ آخر فحص له. السعر مش شامل الشحن، والنهائي هو اللي بيظهر وقت الدفع.</p></div>
 </div>
 <div class="group"><div class="links"><a class="lbtn" href="/brand-bioderma/">كل منتجات بيوديرما</a><a class="lbtn ghost" href="/">رجوع للبحث</a></div></div>
-<div class="group"><div class="glabel">من نفس الماركة</div><div class="gh">منتجات تانية من بيوديرما</div><ul class="more"><li><a href="/p-86/">غسول بيوديرما سيبوم الرغوي 100 مل</a><span class="mp"><bdi>450 ج.م</bdi> في نون</span></li><li><a href="/p-87/">واقي شمس بيوديرما ببيجمنت بيو 40 مل</a><span class="mp"><bdi>2209 ج.م</bdi> في جوميا</span></li><li><a href="/p-203/">ماء ميسيلار بيوديرما سينسيبيو 250 مل</a></li><li><a href="/p-204/">غسول بيوديرما بميسيلار 250 مل</a></li><li><a href="/p-225/">جل بيوديرما 15 مل</a></li><li><a href="/p-226/">واقي شمس بيوديرما 40 مل</a></li></ul></div>
+<div class="group"><div class="glabel">من نفس الماركة</div><div class="gh">منتجات تانية من بيوديرما</div><ul class="more"><li><a href="/p-86/">غسول بيوديرما سيبوم الرغوي 100 مل</a><span class="mp"><bdi>450</bdi><span class="cur-big"> ج.م</span> في نون</span></li><li><a href="/p-87/">واقي شمس بيوديرما ببيجمنت بيو 40 مل</a><span class="mp"><bdi>2209</bdi><span class="cur-big"> ج.م</span> في جوميا</span></li><li><a href="/p-203/">ماء ميسيلار بيوديرما سينسيبيو 250 مل</a></li><li><a href="/p-204/">غسول بيوديرما بميسيلار 250 مل</a></li><li><a href="/p-225/">جل بيوديرما 15 مل</a></li><li><a href="/p-226/">واقي شمس بيوديرما 40 مل</a></li></ul></div>
 <p class="closing"><b>بكام؟</b> — أسعار العناية بالبشرة والشعر في مصر. الأسعار من صفحات المنتجات أو كتالوجات المتاجر نفسها في ١٨ ديسمبر ٢٠٢٦. مفيش حاجة بتتطلب من الصفحة دي.</p><p class="ganote">الموقع بيستخدم جوجل أناليتكس عشان يعرف أي روابط المتاجر اللي بتتفتح.</p><script>(function(){try{if(typeof gtag!=="function")return;gtag("event","product_view",{"product_id": "129", "brand": "bioderma", "cheapest_store": "seif", "cheapest_price": 499.5, "highest_price": 499.5, "gap_pct": 0.0, "stores_with_price": 1, "buyable": true});}catch(e){}})();</script>
 </div></div>
 </body>
