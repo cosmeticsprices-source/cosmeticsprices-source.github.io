@@ -27,7 +27,7 @@
 :root{--ink:#1c1a19;--ink2:#6b6560;--ink3:#6b6560;--line:#e6e0db;--page:#f4efec;--rose:#0b6f66;
 --rose-2:#085a52;--plum:#1c1a19;--soft:#e8f1ef;--soft2:#faf7f4;--gold:#8A5A00;--ok:#0b6f66}
 *{box-sizing:border-box}
-html,body{margin:0;color:var(--ink);font-family:"Noto Sans Arabic",Inter,"Segoe UI",Tahoma,Arial,sans-serif;font-weight:600;
+html,body{margin:0;color:var(--ink);font-family:"Noto Sans Arabic",Inter,"Segoe UI",Tahoma,Arial,sans-serif;font-weight:400;
 background:
 var(--page);
 background-attachment:fixed;min-height:100%}
@@ -35,19 +35,19 @@ a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:14px 12px 44px}
 .card{background:#fff;border-radius:26px;padding:22px 16px 26px;box-shadow:none}
 @media(min-width:768px){.card{padding:38px 44px 44px;border-radius:30px}.wrap{padding:26px 20px 60px}}
-.dash{display:inline-block;width:9px;height:60px;background:var(--rose);border-radius:1px;margin-inline:60px;vertical-align:middle}
+.dash{display:inline-block;width:.155em;height:1.03em;background:#0d7a6f;border-radius:1px;margin-inline-start:.345em;vertical-align:-.15em}
 h1,h2,h3,.gh{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:800}
 h1.logo,.crumb a{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:900}
 .pr,.mp bdi{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:900}
-.tag{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700}
-nav.site a,.glabel,.fact,.sub{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:600}
+.tag,.stores .sp,.res-best .st{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700}
+nav.site a,.glabel,.fact,.sub{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:500}
 h1{font-size:31px;line-height:1.2;margin:0 0 6px;font-weight:800;color:var(--plum);letter-spacing:-.2px}
-@media(min-width:768px){h1{font-size:40px}}
-h1.logo{font-weight:900}
-.sub{margin:0 0 10px;font-size:15px;color:var(--ink2);line-height:1.6}
+@media(min-width:768px){h1{font-size:40px}h1.logo{font-size:58px}}
+h1.logo{font-weight:900;font-size:34px}
+.sub{margin:0 0 10px;font-size:15px;color:#6b6560;line-height:1.6}
 .fact{margin:0 0 14px;color:var(--ink2);font-size:13px;font-weight:700;background:#faf7f4;border:2px solid var(--line);
 display:inline-block;padding:6px 12px;border-radius:999px}
-.intro{margin:0 0 6px;color:var(--ink2);font-size:16px;line-height:1.75}
+.intro{margin:0 0 6px;color:#6b6560;font-size:16px;line-height:1.75}
 nav.site{display:flex;gap:8px;border-bottom:1px solid var(--line);margin:18px 0 4px;flex-wrap:wrap}
 nav.site a{padding:12px 14px;color:var(--ink2);text-decoration:none;font-size:15px;border-radius:12px 12px 0 0}
 nav.site a[aria-current]{color:var(--ink);font-weight:700;border-bottom:3px solid var(--ink);border-radius:0}
@@ -86,7 +86,7 @@ display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;box-shado
 .res-best .st{font-size:14px;font-weight:700;color:var(--ink)}
 .stores{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
 .stores li{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:#fff}
-.stores .sn{flex:none;width:66px;font-size:13px;color:var(--ink2)}
+.stores .sn{flex:none;width:66px;font-size:13px;color:#6b6560;font-weight:500}
 .stores .sp{font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
 .stores li.best{border-color:#cfe3df;background:var(--soft)}
 .stores li.best .sp{color:var(--rose)}
@@ -130,7 +130,8 @@ display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;box-shado
 .map{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:7px;font-size:13px;line-height:1.5}
 @media(min-width:768px){.map{grid-template-columns:1fr 1fr}}
 .map a{color:var(--ink2);text-decoration:underline;text-underline-offset:2px}
-.closing{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--ink2);line-height:1.7}
+.closing{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:#a8a29d;line-height:1.7}
+.cur{font-weight:600}
 .ganote{margin:8px 0 0;font-size:12px;color:var(--ink3);line-height:1.6}
 .tag.aff{background:#eef4f2;color:#0b6f66;border:1px solid #cfe0dc}
 .lk.aff{background:#0b6f66;color:#fff;border-color:#0b6f66}
@@ -148,7 +149,7 @@ bdi{unicode-bidi:isolate}
 <div class="group"><div class="glabel">سويت هيربال · العناية بالشعر · 10ml</div><h1>لوشن سويت هيربال ضد التساقط 7 أمبولات × 10 مل</h1>
 <div class="hero"><a class="hero-img" href="/p-130/" aria-hidden="true" tabindex="-1"><img src="/img/130.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></a></div>
 <p class="intro">أرخص مكان تشتري منه لوشن سويت هيربال ضد التساقط 7 أمبولات × 10 مل من سويت هيربال هو سيف بـ675 ج.م. المنتج ده معمول لـتساقط. تحت هتلاقي سعر كل متجر جانب بعض، وآخر فحص للأسعار ١٨ ديسمبر ٢٠٢٦.</p>
-<ul class="stores"><li class=""><span class="sn">سيف</span><span class="sp"><bdi>675 ج.م</bdi></span><a class="lk" href="https://seif-online.com/en/sweet-herbal-anti-hair-loss-lotion-7-vials10ml" rel="nofollow noopener" target="_blank" data-store="seif" data-product="130" data-position="1">افتح الصفحة</a><span class="dt">آخر فحص: ١٨ ديسمبر ٢٠٢٦ <span class="ok" role="img" aria-label="السعر اتأكد النهاردة">&#10003;</span></span></li><li class="missing"><span class="sn">جوميا</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">نون</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">10.8</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">العزبي</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">أوكسجين</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">الصيدلية</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">إيفا شوب</span><span class="sp">المتجر مش بيبيعه</span></li></ul>
+<ul class="stores"><li class=""><span class="sn">سيف</span><span class="sp"><bdi>675</bdi> <span class="cur">ج.م</span></span><a class="lk" href="https://seif-online.com/en/sweet-herbal-anti-hair-loss-lotion-7-vials10ml" rel="nofollow noopener" target="_blank" data-store="seif" data-product="130" data-position="1">افتح الصفحة</a><span class="dt">آخر فحص: ١٨ ديسمبر ٢٠٢٦ <span class="ok" role="img" aria-label="السعر اتأكد النهاردة">&#10003;</span></span></li><li class="missing"><span class="sn">جوميا</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">نون</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">10.8</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">العزبي</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">أوكسجين</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">الصيدلية</span><span class="sp">المتجر مش بيبيعه</span></li><li class="missing"><span class="sn">إيفا شوب</span><span class="sp">المتجر مش بيبيعه</span></li></ul>
 <p class="checked big"><span class="ok" role="img" aria-label="الأسعار اتأكدت النهاردة">&#10003;</span> اتفحص النهاردة: كل المتاجر اللي بتبيعه</p>
 <div class="note" style="margin-top:14px"><b>السعر النهائي وقت الدفع</b><p>كل سعر هنا آخر سعر شفناه على صفحة المتجر، وجنب كل متجر تاريخ آخر فحص له. السعر مش شامل الشحن، والنهائي هو اللي بيظهر وقت الدفع.</p></div>
 </div>
