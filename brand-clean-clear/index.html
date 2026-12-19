@@ -114,6 +114,8 @@ display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;box-shado
 .hero-price .hpr{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:900;font-size:34px;color:#0b6f66;font-variant-numeric:tabular-nums}
 .hero-price .hcur{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:700;font-size:20px;color:#0b6f66}
 .hero-price .hst{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:500;font-size:15px;color:#6b6560}
+.hero-price .hlb{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:500;font-size:14px;color:#6b6560}
+.hero-price .hdt{font-family:"Noto Sans Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:500;font-size:13px;color:#6b6560}
 .hero-price .hna{font-family:"Noto Kufi Arabic",Inter,Tahoma,Arial,sans-serif;font-weight:900;font-size:34px;color:#6b6560}
 .hero-img{display:block;width:100%;max-width:340px;border-radius:22px;overflow:hidden;background:var(--soft2)}
 .hero-img img{width:100%;height:auto;display:block;aspect-ratio:1/1;object-fit:cover}
@@ -160,12 +162,12 @@ bdi{unicode-bidi:isolate}
 <p class="intro">بنشوف منتجات كلين آند كلير في المتاجر اللي بنتابعها، بس مفيش سعر متاح لهم دلوقتي. أول ما السعر يظهر هنكتبه بتاريخه.</p>
 <div class="search" style="margin-top:16px"><label for="q" class="glabel">اكتب اسم المنتج أو الماركة</label>
 <input id="q" type="search" autocomplete="off" placeholder="دوّر جوه كلين آند كلير"></div>
-<div class="bar"><span class="count" id="count">٠ نتيجة، مرتبة من الأرخص</span></div>
+<div class="bar"><span class="count" id="count">٠ نتيجة، مرتبة حسب السعر المعروض</span></div>
 <div id="results"></div>
 <button type="button" class="btn" id="more" hidden>اعرض ٦٠ كمان</button>
 </div>
 <div class="group"><div class="links"><a class="lbtn" href="/brands/">كل الماركات</a><a class="lbtn ghost" href="/">رجوع للبحث</a></div></div>
-<p class="closing"><b>بكام؟</b> — أسعار العناية بالبشرة والشعر في مصر. الأسعار من صفحات المنتجات أو كتالوجات المتاجر نفسها في ١٩ ديسمبر ٢٠٢٦.</p><p class="ganote">الموقع بيستخدم جوجل أناليتكس عشان يعرف أي روابط المتاجر اللي بتتفتح.</p>
+<p class="closing"><b>بكام؟</b> — أسعار العناية بالبشرة والشعر في مصر. الأسعار من صفحات المنتجات أو كتالوجات المتاجر نفسها، وكل سعر جنبه تاريخ آخر فحص ليه.</p><p class="ganote">الموقع بيستخدم جوجل أناليتكس عشان يعرف أي روابط المتاجر اللي بتتفتح.</p>
 <script>
 (function(){
   var list = document.getElementById('results');
@@ -243,7 +245,7 @@ bdi{unicode-bidi:isolate}
       rows.slice(0, state.shown).forEach(function(r){ frag.appendChild(card(r)); });
       list.textContent = '';
       list.appendChild(frag);
-      if(count) count.textContent = arNum(rows.length) + ' نتيجة، مرتبة من الأرخص';
+      if(count) count.textContent = arNum(rows.length) + ' نتيجة، مرتبة حسب السعر المعروض';
       if(more) more.hidden = rows.length <= state.shown;
     });
   }
