@@ -89,7 +89,8 @@ display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;box-shado
 .res-best .st{font-size:14px;font-weight:500;color:var(--ink)}
 .stores{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
 .stores li{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:#fff}
-.stores .sn{flex:none;width:66px;font-size:13px;color:#6b6560;font-weight:500}
+.stores .sn{flex:none;min-width:66px;max-width:170px;font-size:13px;color:#6b6560;font-weight:500;line-height:1.35}
+.stores .sl{display:block;font-size:11px;color:#8b8580;font-weight:500;margin-top:2px;white-space:nowrap}
 .stores .sp{font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
 .stores li.best{border-color:#cfe3df;background:var(--soft)}
 .stores li.best .sp{color:var(--rose)}
