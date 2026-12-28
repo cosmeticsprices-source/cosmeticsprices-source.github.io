@@ -151,17 +151,27 @@ bdi{unicode-bidi:isolate}
 
 .cmp{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:14.5px;background:#fff;
  border:2px solid var(--line);border-radius:18px;overflow:hidden}
-.cmp th,.cmp td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp th,.cmp td{padding:11px 12px;text-align:right;border-bottom:1px solid var(--line);vertical-align:middle;white-space:nowrap}
+.cmp td:nth-child(5){white-space:normal}
+.cmpwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .cmp th{background:#faf7f4;font-size:12.5px;color:var(--ink2);font-weight:700}
 .cmp tr:last-child td{border-bottom:0}
 .cmp .pname{font-weight:700}
 .cmp .pname a{color:var(--ink);text-decoration:none}
+.cmp .pname{display:flex;align-items:center;gap:8px}
+.cmp .thumb{width:36px;height:36px;border-radius:9px;border:1px solid var(--line);object-fit:contain;background:#fff;flex:0 0 36px}
 .cmp .offers{display:block;line-height:1.9}
 .cmp .offers .st{color:var(--ink2)}
 .cmp .note{display:inline-block;margin-inline-start:6px;font-size:11px;color:var(--rose);
  background:var(--soft);border-radius:999px;padding:1px 8px;font-weight:700}
 .cmp .unknown{color:var(--ink3)}
 .cmp .per{font-variant-numeric:tabular-nums}
+.story{margin:14px 0 16px;padding:12px 15px;border:2px solid var(--line);border-radius:18px;background:#faf7f4}
+.story h2{font-size:14.5px;margin:0 0 8px;color:var(--plum)}
+.story .grid{display:grid;gap:9px}
+.story .b{margin:0}
+.story .b b{display:block;font-size:12.5px;color:var(--ink2);margin-bottom:3px}
+.story .b p{margin:0;font-size:12.8px;line-height:1.65;color:var(--ink)}
 .ask{margin:22px 0 0;padding:16px 18px;border:2px solid var(--line);border-radius:18px;background:#fff;
  font-size:17px;font-weight:700;color:var(--plum)}
 .links{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:10px;font-size:14px}
@@ -177,7 +187,8 @@ bdi{unicode-bidi:isolate}
 <nav class="site" aria-label="صفحات الموقع"><a href="/">دوّر على سعر</a><a href="/brands/">الماركات</a><a href="/benefits/">بالفايدة</a></nav>
 <div class="group"><div class="glabel">المادة الفعالة · نياسيناميد</div><h1>نياسيناميد — المستورد والمصري، والفرق في السعر</h1>
 <p class="intro">التلاتة فيهم نياسيناميد، والتلاتة ٣٠ مل. المصري مش بيعلن تركيزه. والمستوردين بيعلنوا ١٠%. الأرخص ٢٤٣، وأغلى واحد ٦٩٠ — فرق ٤٤٧ جنيه. إحنا بنقول الأرقام، والقرار ليك. آخر فحص: ٢٨ ديسمبر ٢٠٢٦.</p>
-<table class="cmp"><thead><tr><th>المنتج</th><th>البلد</th><th>التركيز</th><th>الحجم</th><th>السعر</th><th>سعر المللي</th></tr></thead><tbody><tr><td class="pname"><a href="/p-475/">إيفا سكين كلينيك نياسيناميد</a></td><td>مصري</td><td class="unknown">مش معلن</td><td>٣٠ مل</td><td><span class="offers"><bdi>٢٤٣</bdi> ج.م <span class="st">إيفا شوب</span><br><bdi>٢٧٠</bdi> ج.م <span class="st">أوكسجين</span></span></td><td class="per">٨.١٠ ج.م</td></tr><tr><td class="pname"><a href="/p-620/">ذا أورديناري نياسيناميد + زنك</a></td><td>مستورد</td><td>١٠٪ + زنك ١٪</td><td>٣٠ مل</td><td><span class="offers"><bdi>٥٩٩</bdi> ج.م <span class="st">جوميا</span><span class="note">باقي وحدات</span><br><bdi>٦٠٠</bdi> ج.م <span class="st">أوكسجين</span></span></td><td class="per">١٩.٩٧ ج.م</td></tr><tr><td class="pname"><a href="/p-292/">نيتروجينا هيدرو بوست نياسيناميد</a></td><td>مستورد</td><td>١٠٪</td><td>٣٠ مل</td><td><span class="offers"><bdi>٦٩٠</bdi> ج.م <span class="st">العزبي</span></span></td><td class="per">٢٣ ج.م</td></tr></tbody></table>
+<section class="story"><h2>النياسيناميد — إيه الحكاية</h2><div class="grid"><div class="b"><b>إيه هي</b><p>النياسيناميد شكل من فيتامين ب٣. بيدخل في كريمات وسيرومات كتير، ومش مقشر ومش حمض — عشان كده بيتحط في روتينات كتير.</p></div><div class="b"><b>بتُستخدم في إيه</b><p>البراندات بتكتب عليه توحيد لون البشرة · تقليل مظهر المسام · ترطيب. إحنا بننقل اللي هما بيقولوه — مش تأكيد منّنا، ومش وعد بنتيجة.</p></div><div class="b"><b>إزاي تدخل في الروتين</b><p>بعد الغسول وقبل المرطب. لو بتستخدمي أكتر من منتج، اتبعي الترتيب المكتوب على العلبة. الصبح لازم واقي شمس فوقه.</p></div><div class="b"><b>خد بالك</b><p>التركيز العالي مش أحسن لكل بشرة. البشرة الحساسة ممكن تتهيج من التركيزات العالية — ابدئي مرة في اليوم، ولو حسيتي حرقة أو احمرار وقفي. ولو عندك مشكلة جلدية، دي حاجة الدكتور مش الصفحة.</p></div></div></section>
+<div class="cmpwrap"><table class="cmp"><thead><tr><th>المنتج</th><th>البلد</th><th>التركيز</th><th>الحجم</th><th>السعر</th><th>سعر المللي</th></tr></thead><tbody><tr><td class="pname"><img class="thumb" src="/img/475.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-475/">إيفا سكين كلينيك نياسيناميد</a></td><td>مصري</td><td class="unknown">مش معلن</td><td>٣٠ مل</td><td><span class="offers"><bdi>٢٤٣</bdi> ج.م <span class="st">إيفا شوب</span><br><bdi>٢٧٠</bdi> ج.م <span class="st">أوكسجين</span></span></td><td class="per">٨.١٠ ج.م</td></tr><tr><td class="pname"><img class="thumb" src="/img/620.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-620/">ذا أورديناري نياسيناميد + زنك</a></td><td>مستورد</td><td>١٠٪ + زنك ١٪</td><td>٣٠ مل</td><td><span class="offers"><bdi>٥٩٩</bdi> ج.م <span class="st">جوميا</span><span class="note">باقي وحدات</span><br><bdi>٦٠٠</bdi> ج.م <span class="st">أوكسجين</span></span></td><td class="per">١٩.٩٧ ج.م</td></tr><tr><td class="pname"><img class="thumb" src="/img/292.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-292/">نيتروجينا هيدرو بوست نياسيناميد</a></td><td>مستورد</td><td>١٠٪</td><td>٣٠ مل</td><td><span class="offers"><bdi>٦٩٠</bdi> ج.م <span class="st">العزبي</span></span></td><td class="per">٢٣ ج.م</td></tr></tbody></table></div>
 <p class="more">فيه متاجر تانية لكل منتج — اللينك على اسم المنتج.</p><p class="disc">التركيز زي ما هو معلن على صفحة البراند أو المتجر — و«مش معلن» معناها إن الرقم مش منشور، مش إن المنتج مفيهوش المادة. دي أسعار ومعلومات، مش نصيحة طبية.</p>
 <p class="ask">إنتي بتشتري بالتركيز ولا بالسعر؟</p>
 <ul class="links"><li><a href="/p-475/">صفحة إيفا سكين كلينيك نياسيناميد</a></li><li><a href="/p-620/">صفحة ذا أورديناري نياسيناميد + زنك</a></li><li><a href="/p-292/">صفحة نيتروجينا هيدرو بوست نياسيناميد</a></li><li><a href="/brand-eva/">كل منتجات إيفا</a></li><li><a href="/brand-the-ordinary/">كل منتجات ذا أورديناري</a></li><li><a href="/brand-neutrogena/">كل منتجات نيتروجينا</a></li></ul>
