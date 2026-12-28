@@ -166,18 +166,44 @@ bdi{unicode-bidi:isolate}
  background:var(--soft);border-radius:999px;padding:1px 8px;font-weight:700}
 .cmp .unknown{color:var(--ink3)}
 .cmp .per{font-variant-numeric:tabular-nums}
-.story{margin:14px 0 16px;padding:12px 15px;border:2px solid var(--line);border-radius:18px;background:#faf7f4}
+.storyrow{display:grid;grid-template-columns:1fr 208px;grid-template-areas:"story photo" "table table";gap:12px;align-items:stretch;margin:10px 0 0}
+.storyrow .story{margin:0}
+.storyrow .tablearea{grid-area:table;margin:0;min-width:0}
+.ph{grid-area:photo;margin:0;border:2px solid var(--line);border-radius:18px;overflow:hidden;background:#efe7e0}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
+.pills span{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:700;color:var(--rose);
+ background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.pills svg{width:14px;height:14px;flex:0 0 14px}
+.story{margin:14px 0 16px;padding:11px 14px;border:2px solid var(--line);border-radius:18px;background:#faf7f4}
 .story h2{font-size:14.5px;margin:0 0 8px;color:var(--plum)}
-.story .grid{display:grid;gap:9px}
+.story .grid{display:grid;gap:8px}
 .story .b{margin:0}
-.story .b b{display:block;font-size:12.5px;color:var(--ink2);margin-bottom:3px}
-.story .b p{margin:0;font-size:12.8px;line-height:1.65;color:var(--ink)}
+.story .b b{display:block;font-size:12.2px;color:var(--ink2);margin-bottom:3px}
+.story .b p{margin:0;font-size:12.5px;line-height:1.6;color:var(--ink)}
 .ask{margin:22px 0 0;padding:16px 18px;border:2px solid var(--line);border-radius:18px;background:#fff;
  font-size:17px;font-weight:700;color:var(--plum)}
 .links{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:10px;font-size:14px}
 .links a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .more{margin:8px 0 0;font-size:13px;color:var(--ink2)}
 .disc{margin:16px 0 0;font-size:12.5px;line-height:1.9;color:var(--ink3)}
+.cards{display:none}
+.pcard{background:#fff;border:2px solid var(--line);border-radius:16px;padding:11px 13px;margin:0 0 10px}
+.pcard .top{display:flex;align-items:center;gap:9px;margin-bottom:8px}
+.pcard .top img{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);object-fit:contain;background:#fff;flex:0 0 44px}
+.pcard .top a{font-weight:700;font-size:14px;color:var(--ink);text-decoration:none;line-height:1.4}
+.pcard dl{display:grid;grid-template-columns:auto 1fr;gap:5px 10px;margin:0;font-size:13px}
+.pcard dt{color:var(--ink2);font-size:12.5px}
+.pcard dd{margin:0;color:var(--ink)}
+.pcard .pr{line-height:1.75}
+.pcard .pr bdi{font-weight:700}
+.pcard .pr .st{color:var(--ink2)}
+.pcard .note{display:inline-block;margin-inline-start:5px;font-size:11px;color:var(--rose);
+ background:var(--soft);border-radius:999px;padding:1px 7px;font-weight:700}
+@media(max-width:760px){.storyrow{grid-template-columns:1fr;grid-template-areas:"story" "photo" "table"}
+ .ph{aspect-ratio:16/9;margin-top:0}
+ .ph img{object-position:50% 22%}
+ .cmpwrap{display:none}.cards{display:block;margin-top:12px}}
 @media(max-width:600px){.cmp{font-size:12.5px}.cmp th,.cmp td{padding:9px 7px}}
 </style>
 </head>
@@ -187,8 +213,15 @@ bdi{unicode-bidi:isolate}
 <nav class="site" aria-label="صفحات الموقع"><a href="/">دوّر على سعر</a><a href="/brands/">الماركات</a><a href="/benefits/">بالفايدة</a></nav>
 <div class="group"><div class="glabel">المادة الفعالة · نياسيناميد</div><h1>نياسيناميد — المستورد والمصري، والفرق في السعر</h1>
 <p class="intro">التلاتة فيهم نياسيناميد، والتلاتة ٣٠ مل. المصري مش بيعلن تركيزه. والمستوردين بيعلنوا ١٠%. الأرخص ٢٤٣، وأغلى واحد ٦٩٠ — فرق ٤٤٧ جنيه. إحنا بنقول الأرقام، والقرار ليك. آخر فحص: ٢٨ ديسمبر ٢٠٢٦.</p>
-<section class="story"><h2>النياسيناميد — إيه الحكاية</h2><div class="grid"><div class="b"><b>إيه هي</b><p>النياسيناميد شكل من فيتامين ب٣. بيدخل في كريمات وسيرومات كتير، ومش مقشر ومش حمض — عشان كده بيتحط في روتينات كتير.</p></div><div class="b"><b>بتُستخدم في إيه</b><p>البراندات بتكتب عليه توحيد لون البشرة · تقليل مظهر المسام · ترطيب. إحنا بننقل اللي هما بيقولوه — مش تأكيد منّنا، ومش وعد بنتيجة.</p></div><div class="b"><b>إزاي تدخل في الروتين</b><p>بعد الغسول وقبل المرطب. لو بتستخدمي أكتر من منتج، اتبعي الترتيب المكتوب على العلبة. الصبح لازم واقي شمس فوقه.</p></div><div class="b"><b>خد بالك</b><p>التركيز العالي مش أحسن لكل بشرة. البشرة الحساسة ممكن تتهيج من التركيزات العالية — ابدئي مرة في اليوم، ولو حسيتي حرقة أو احمرار وقفي. ولو عندك مشكلة جلدية، دي حاجة الدكتور مش الصفحة.</p></div></div></section>
+<!-- photo credit: Pexels · photo by Alexander Krivitskiy · Pexels License (free for commercial use, no attribution required) · https://www.pexels.com/photo/a-woman-s-face-10658350/ -->
+<div class="storyrow">
+<section class="story"><h2>النياسيناميد — إيه الحكاية</h2><div class="grid"><div class="b"><b>إيه هي</b><p>النياسيناميد شكل من فيتامين ب٣. بيدخل في كريمات وسيرومات كتير، ومش مقشر ومش حمض — عشان كده بيتحط في روتينات كتير.</p></div><div class="b"><b>بتُستخدم في إيه</b><p>البراندات بتكتب عليه توحيد لون البشرة · تقليل مظهر المسام · ترطيب. إحنا بننقل اللي هما بيقولوه — مش تأكيد منّنا، ومش وعد بنتيجة.</p><div class="pills"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9.3" cy="12" r="5.6"/><circle cx="14.7" cy="12" r="5.6"/></svg>توحيد اللون</span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6.5" cy="6.5" r="1.7"/><circle cx="12" cy="6.5" r="1.7"/><circle cx="17.5" cy="6.5" r="1.7"/><circle cx="6.5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="17.5" cy="12" r="1.7"/><circle cx="6.5" cy="17.5" r="1.7"/><circle cx="12" cy="17.5" r="1.7"/><circle cx="17.5" cy="17.5" r="1.7"/></svg>المسام</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3.4c3.4 4.3 5.6 7 5.6 9.4a5.6 5.6 0 0 1-11.2 0c0-2.4 2.2-5.1 5.6-9.4z"/></svg>الترطيب</span></div></div><div class="b"><b>إزاي تدخل في الروتين</b><p>بعد الغسول وقبل المرطب. لو بتستخدمي أكتر من منتج، اتبعي الترتيب المكتوب على العلبة. الصبح لازم واقي شمس فوقه.</p></div><div class="b"><b>خد بالك</b><p>التركيز العالي مش أحسن لكل بشرة. البشرة الحساسة ممكن تتهيج من التركيزات العالية — ابدئي مرة في اليوم، ولو حسيتي حرقة أو احمرار وقفي. ولو عندك مشكلة جلدية، دي حاجة الدكتور مش الصفحة.</p></div></div></section>
+<figure class="ph"><img src="/img/niacinamide-10658350.jpg" alt="بشرة وجه بإضاءة ناعمة — صورة توضيحية" width="560" height="700" loading="lazy"></figure>
+<div class="tablearea">
 <div class="cmpwrap"><table class="cmp"><thead><tr><th>المنتج</th><th>البلد</th><th>التركيز</th><th>الحجم</th><th>السعر</th><th>سعر المللي</th></tr></thead><tbody><tr><td class="pname"><img class="thumb" src="/img/475.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-475/">إيفا سكين كلينيك نياسيناميد</a></td><td>مصري</td><td class="unknown">مش معلن</td><td>٣٠ مل</td><td><span class="offers"><bdi>٢٤٣</bdi> ج.م <span class="st">إيفا شوب</span><br><bdi>٢٧٠</bdi> ج.م <span class="st">أوكسجين</span></span></td><td class="per">٨.١٠ ج.م</td></tr><tr><td class="pname"><img class="thumb" src="/img/620.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-620/">ذا أورديناري نياسيناميد + زنك</a></td><td>مستورد</td><td>١٠٪ + زنك ١٪</td><td>٣٠ مل</td><td><span class="offers"><bdi>٥٩٩</bdi> ج.م <span class="st">جوميا</span><span class="note">باقي وحدات</span><br><bdi>٦٠٠</bdi> ج.م <span class="st">أوكسجين</span></span></td><td class="per">١٩.٩٧ ج.م</td></tr><tr><td class="pname"><img class="thumb" src="/img/292.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-292/">نيتروجينا هيدرو بوست نياسيناميد</a></td><td>مستورد</td><td>١٠٪</td><td>٣٠ مل</td><td><span class="offers"><bdi>٦٩٠</bdi> ج.م <span class="st">العزبي</span></span></td><td class="per">٢٣ ج.م</td></tr></tbody></table></div>
+<div class="cards"><div class="pcard"><div class="top"><img src="/img/475.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-475/">إيفا سكين كلينيك نياسيناميد</a></div><dl><dt>البلد</dt><dd>مصري</dd><dt>التركيز</dt><dd class="unknown">مش معلن</dd><dt>الحجم</dt><dd>٣٠ مل</dd><dt>السعر</dt><dd class="pr"><div><bdi>٢٤٣</bdi> ج.م <span class="st">إيفا شوب</span></div><div><bdi>٢٧٠</bdi> ج.م <span class="st">أوكسجين</span></div></dd><dt>سعر المللي</dt><dd>٨.١٠ ج.م</dd></dl></div><div class="pcard"><div class="top"><img src="/img/620.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-620/">ذا أورديناري نياسيناميد + زنك</a></div><dl><dt>البلد</dt><dd>مستورد</dd><dt>التركيز</dt><dd>١٠٪ + زنك ١٪</dd><dt>الحجم</dt><dd>٣٠ مل</dd><dt>السعر</dt><dd class="pr"><div><bdi>٥٩٩</bdi> ج.م <span class="st">جوميا</span><span class="note">باقي وحدات</span></div><div><bdi>٦٠٠</bdi> ج.م <span class="st">أوكسجين</span></div></dd><dt>سعر المللي</dt><dd>١٩.٩٧ ج.م</dd></dl></div><div class="pcard"><div class="top"><img src="/img/292.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-292/">نيتروجينا هيدرو بوست نياسيناميد</a></div><dl><dt>البلد</dt><dd>مستورد</dd><dt>التركيز</dt><dd>١٠٪</dd><dt>الحجم</dt><dd>٣٠ مل</dd><dt>السعر</dt><dd class="pr"><div><bdi>٦٩٠</bdi> ج.م <span class="st">العزبي</span></div></dd><dt>سعر المللي</dt><dd>٢٣ ج.م</dd></dl></div></div>
+</div>
+</div>
 <p class="more">فيه متاجر تانية لكل منتج — اللينك على اسم المنتج.</p><p class="disc">التركيز زي ما هو معلن على صفحة البراند أو المتجر — و«مش معلن» معناها إن الرقم مش منشور، مش إن المنتج مفيهوش المادة. دي أسعار ومعلومات، مش نصيحة طبية.</p>
 <p class="ask">إنتي بتشتري بالتركيز ولا بالسعر؟</p>
 <ul class="links"><li><a href="/p-475/">صفحة إيفا سكين كلينيك نياسيناميد</a></li><li><a href="/p-620/">صفحة ذا أورديناري نياسيناميد + زنك</a></li><li><a href="/p-292/">صفحة نيتروجينا هيدرو بوست نياسيناميد</a></li><li><a href="/brand-eva/">كل منتجات إيفا</a></li><li><a href="/brand-the-ordinary/">كل منتجات ذا أورديناري</a></li><li><a href="/brand-neutrogena/">كل منتجات نيتروجينا</a></li></ul>
