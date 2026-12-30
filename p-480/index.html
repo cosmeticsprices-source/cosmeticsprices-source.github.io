@@ -166,6 +166,10 @@ bdi{unicode-bidi:isolate}
 .lk.buy{background:#0b6f66;color:#fff;border-radius:10px;padding:7px 12px;text-decoration:none;font-weight:700;font-size:12.5px;white-space:nowrap}
 .hero-cta{margin:0 0 14px}
 @media(min-width:768px){.hero-img{margin-inline:auto}}
+.lk.buy{background:#0b6f66;color:#fff;border-radius:10px;padding:7px 12px;text-decoration:none;font-weight:700;font-size:12.5px;white-space:nowrap}
+.hero-cta{margin:0 0 14px}
+@media(min-width:768px){.hero-img{margin-inline:auto}}
+@media(max-width:480px){nav.site, .site{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:2px;margin:14px 0 4px}nav.site a, .site a{flex:0 0 auto;padding:10px 9px;font-size:14px}nav.site::-webkit-scrollbar, .site::-webkit-scrollbar{display:none}}
 </style>
 <script>/*bk-outbound*/(function(){try{function num(t){try{if(!t)return null;t=t.replace(/[\u0660-\u0669]/g,function(d){return String(d.charCodeAt(0)-1632);}).replace(/[\u06F0-\u06F9]/g,function(d){return String(d.charCodeAt(0)-1776);}).replace(/\u066B/g,".");var m=t.replace(/[,\u066C]/g,"").match(/\d+(?:\.\d+)?/);return m?parseFloat(m[0]):null;}catch(e){return null;}}function fire(a){try{if(typeof gtag!=="function")return;var li=a.closest?a.closest("li"):null,sp=li?li.querySelector(".sp"):null;var p=num(sp?sp.textContent:"");var d={product_id:a.getAttribute("data-product")||"",store:a.getAttribute("data-store")||"",displayed_price:p===null?"":p,store_position:parseInt(a.getAttribute("data-position")||"0",10),in_stock:!(li&&li.classList.contains("oos")),is_best:!!(li&&li.classList.contains("best")),affiliate:!!(a.classList.contains("aff")),page:location.pathname,transport_type:"beacon"};gtag("event","outbound_click",d);}catch(e){}}function pick(e){var a=e.target&&e.target.closest?e.target.closest("a[data-store][data-product]"):null;if(a)fire(a);}document.addEventListener("click",pick,true);document.addEventListener("auxclick",pick,true);}catch(e){}})();</script>
 </head>
