@@ -6541,15 +6541,15 @@
   "ptn": "327",
   "lb": "آخر سعر شفناه:",
   "sn": "نون",
-  "av": "متوفر: نون 327 · أوكسجين 600 · جوميا 999",
+  "av": "متوفر: نون 327 · أوكسجين 600",
   "ck": "مفيش متجر اتفحص في ٣١ ديسمبر ٢٠٢٦ · آخر فحص: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
   "nameNorm": "سيروم ذا اورديناري كافيين 5% + egcg 30 مل the ordinary caffeine solution 5% + egcg ذا اورديناري 30ml the ordinary",
   "cat": "العناية بالبشرة",
   "concerns": "",
-  "stores": "noon oxygen jumia",
-  "gap": 672.0
+  "stores": "noon oxygen",
+  "gap": 273.0
  },
  {
   "n": 589,
@@ -8641,14 +8641,14 @@
   "ptn": "750",
   "lb": "آخر سعر شفناه:",
   "sn": "نون",
-  "av": "متوفر: نون 750 · 10.8 880 · أوكسجين 1200",
+  "av": "متوفر: نون 750 · جوميا 790 · 10.8 880 · أوكسجين 1200",
   "ck": "<span class=\"ok\" role=\"img\" aria-label=\"الأسعار اتأكدت في ٣١ ديسمبر ٢٠٢٦\">&#10003;</span> اتفحص في ٣١ ديسمبر ٢٠٢٦: بعض المتاجر اللي بتبيعه · الباقي آخر فحص لهم: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
   "nameNorm": "واقي شمس بيوتي اوف جوزون relief sun aqua-fresh rice + b5 spf50+ pa++++ 50ml beauty of joseon relief sun aqua-fresh rice + b5 spf50+ pa++++ بيوتي اوف جوزون 50 ml beauty of joseon",
   "cat": "العناية بالبشرة",
   "concerns": "واقي شمس",
-  "stores": "noon 108 oxygen",
+  "stores": "noon jumia 108 oxygen",
   "gap": 450.0
  },
  {
