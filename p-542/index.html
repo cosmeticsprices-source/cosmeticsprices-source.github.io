@@ -221,17 +221,17 @@ nav.site a[aria-current]{color:var(--rose);border-bottom-color:var(--rose);font-
   padding:13px 14px;border-radius:16px;margin:0 0 10px;background:#fff;border:1px solid var(--line)}
 .stores li .sn{grid-area:1/1;min-width:0;max-width:none;font-size:15px;font-weight:800;color:var(--ink)}
 .stores li .sn .sl{display:none;font-size:11px;color:var(--ink2);font-weight:600;margin-top:2px}
-.stores li.best.cheap .sn::before{content:"الأرخص";display:inline-block;background:var(--ink);color:#fff;
+.stores li.cheap .sn::before{content:"الأرخص";display:inline-block;background:var(--ink);color:#fff;
   font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:6px;margin-inline-end:6px;vertical-align:middle}
 .stores li .sp{grid-area:1/2;font-size:22px;font-weight:800;white-space:nowrap;justify-self:end}
 .stores li .sp .cur{font-size:12px;font-weight:700;color:var(--ink2);margin-inline-start:2px}
 .stores li .tag{grid-area:2/2;justify-self:end;font-size:11px}
 .stores li .dt{grid-area:2/1;font-size:11.5px;color:var(--ink2);display:block;line-height:1.7}
-.stores li .lk.buy,.stores li .lk{grid-area:3/1/3/3;margin:9px 0 0;width:100%;min-height:46px;
+.stores li .lk.buy,.stores li .lk{grid-column:1/-1;margin:9px 0 0;width:100%;min-height:46px;
   border-radius:12px;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;
   text-decoration:none}
 .stores li .lk:not(.buy){background:transparent;color:var(--ink2);border:1px solid var(--line);font-weight:700}
-.stores li.best{border:1.5px solid var(--teal);background:#F4F9F8}
+.stores li.best,.stores li.cheap{border:1.5px solid var(--teal);background:#F4F9F8}
 .stores li.oos,.stores li.missing{background:#FBF7F8;border-style:solid}
 .stores li.oos .sp,.stores li.missing .sp{color:var(--ink2);font-weight:700}
 .stores .tag.low,.stores .stale{display:none}
@@ -240,6 +240,11 @@ nav.site a[aria-current]{color:var(--rose);border-bottom-color:var(--rose);font-
 .affnote{font-size:11.5px;color:var(--ink3)}
 .checked.big{font-size:12.5px;color:var(--ink2);font-weight:600}
 .more .mp,.mp{color:var(--ink2)}
+
+/* سطر التوفير فوق الزرار */
+.stores li .save{grid-column:1/-1;margin:10px 0 0;font-size:12.5px;font-weight:700;color:var(--ink)}
+.stores li .save b{color:var(--teal);font-weight:800}
+.stores li .save b.who{color:var(--ink)}
 
 /* الشريط السفلي الثابت */
 .dock{position:fixed;inset-inline:0;bottom:0;background:rgba(255,255,255,.97);
@@ -267,7 +272,7 @@ nav.site a[aria-current]{color:var(--rose);border-bottom-color:var(--rose);font-
 <p class="intro">بتدوّر على سعر ماسك لوريال إلفيف إكستراورديناري أويل 300 مل في مصر؟ سعر متأكد في ٣٠ ديسمبر ٢٠٢٦: 500 ج.م في أوكسجين. عبوة 300ml، ووآخر فحص للأسعار ٣٠ ديسمبر ٢٠٢٦.</p>
 
 <div class="gh">مقارنة الأسعار</div>
-<ul class="stores"><li class=""><span class="sn">أوكسجين</span><span class="sp"><bdi>500</bdi> <span class="cur">ج.م</span></span><span class="tag sz">300 مل</span><a class="lk buy" href="https://oxygenpharmacyeg.com/products/l-oreal-elvive-extraordinary-oil-replenishing-hair-mask-with-jojoba-oil-for-very-dry-hair-300-ml" rel="nofollow noopener" target="_blank" data-store="oxygen" data-product="542" data-position="1">اشتري من أوكسجين — 500 ج.م</a><span class="dt">آخر فحص: ٣٠ ديسمبر ٢٠٢٦ <span class="ok" role="img" aria-label="السعر اتأكد في ٣٠ ديسمبر ٢٠٢٦">&#10003;</span></span></li><li class="missing" data-absent="unverified"><span class="sn">جوميا</span><span class="sp">مفيش عرض مسجّل عندنا من جوميا</span></li><li class="missing" data-absent="unverified"><span class="sn">نون</span><span class="sp">مفيش عرض مسجّل عندنا من نون</span></li><li class="missing" data-absent="unverified"><span class="sn">10.8</span><span class="sp">مفيش عرض مسجّل عندنا من 10.8</span></li><li class="missing" data-absent="unverified"><span class="sn">سيف</span><span class="sp">مفيش عرض مسجّل عندنا من سيف</span></li><li class="missing" data-absent="unverified"><span class="sn">العزبي</span><span class="sp">مفيش عرض مسجّل عندنا من العزبي</span></li><li class="missing" data-absent="unverified"><span class="sn">إيفا شوب</span><span class="sp">مفيش عرض مسجّل عندنا من إيفا شوب</span></li></ul>
+<ul class="stores"><li class="cheap"><span class="sn">أوكسجين</span><span class="sp"><bdi>500</bdi> <span class="cur">ج.م</span></span><span class="tag sz">300 مل</span><a class="lk buy" href="https://oxygenpharmacyeg.com/products/l-oreal-elvive-extraordinary-oil-replenishing-hair-mask-with-jojoba-oil-for-very-dry-hair-300-ml" rel="nofollow noopener" target="_blank" data-store="oxygen" data-product="542" data-position="1">اشتري من أوكسجين — 500 ج.م</a><span class="dt">آخر فحص: ٣٠ ديسمبر ٢٠٢٦ <span class="ok" role="img" aria-label="السعر اتأكد في ٣٠ ديسمبر ٢٠٢٦">&#10003;</span></span></li><li class="missing" data-absent="unverified"><span class="sn">جوميا</span><span class="sp">مفيش عرض مسجّل عندنا من جوميا</span></li><li class="missing" data-absent="unverified"><span class="sn">نون</span><span class="sp">مفيش عرض مسجّل عندنا من نون</span></li><li class="missing" data-absent="unverified"><span class="sn">10.8</span><span class="sp">مفيش عرض مسجّل عندنا من 10.8</span></li><li class="missing" data-absent="unverified"><span class="sn">سيف</span><span class="sp">مفيش عرض مسجّل عندنا من سيف</span></li><li class="missing" data-absent="unverified"><span class="sn">العزبي</span><span class="sp">مفيش عرض مسجّل عندنا من العزبي</span></li><li class="missing" data-absent="unverified"><span class="sn">إيفا شوب</span><span class="sp">مفيش عرض مسجّل عندنا من إيفا شوب</span></li></ul>
 <p class="checked big"><span class="ok" role="img" aria-label="اتأكدنا">&#10003;</span> آخر فحص للأسعار: ٣٠ ديسمبر ٢٠٢٦</p>
 <div class="note" style="margin-top:14px"><b>السعر النهائي وقت الدفع</b><p>كل سعر هنا آخر سعر شفناه على صفحة المتجر، وجنب كل متجر تاريخ آخر فحص له. السعر مش شامل الشحن، والنهائي هو اللي بيظهر وقت الدفع.</p></div>
 </div>
