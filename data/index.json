@@ -493,14 +493,14 @@
   "ptn": "72",
   "lb": "السعر:",
   "sn": "10.8",
-  "av": "متوفر: جوميا 135 · 10.8 72 · إيفا شوب 76.5 · نون 174.7",
+  "av": "متوفر: 10.8 72 · إيفا شوب 76.5 · جوميا 135 · نون 174.7",
   "ck": "<span class=\"ok\" role=\"img\" aria-label=\"الأسعار اتأكدت في ٣١ ديسمبر ٢٠٢٦\">&#10003;</span> اتفحص في ٣١ ديسمبر ٢٠٢٦: بعض المتاجر اللي بتبيعه · الباقي آخر فحص لهم: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
   "nameNorm": "شامبو ايفا الو المقوي بزيت الاركان 230 مل eva aloe strengthening shampoo with aloe vera & moroccan argan oil – 230 ml ايفا 230ml eva",
   "cat": "العناية بالشعر",
   "concerns": "",
-  "stores": "jumia 108 eva noon",
+  "stores": "108 eva jumia noon",
   "gap": 102.7
  },
  {
@@ -1774,14 +1774,14 @@
   "ptn": "96.9",
   "lb": "آخر سعر شفناه:",
   "sn": "جوميا",
-  "av": "متوفر: جوميا 96.9 · نون 117 · جوميا 96.9 · جوميا 96.99",
+  "av": "متوفر: جوميا 96.9 · جوميا 96.9 · جوميا 96.99 · نون 117",
   "ck": "مفيش متجر اتفحص في ٣١ ديسمبر ٢٠٢٦ · آخر فحص: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
   "nameNorm": "لوشن جسم بوبانا بجوز الهند 240 مل bobana body lotion with coconut milk 240ml بوبانا 240ml bobana",
   "cat": "العناية بالجسم",
   "concerns": "",
-  "stores": "jumia noon",
+  "stores": "jumia jumia jumia noon",
   "gap": 20.1
  },
  {
@@ -1900,14 +1900,14 @@
   "ptn": "102",
   "lb": "آخر سعر شفناه:",
   "sn": "إيفا شوب",
-  "av": "متوفر: جوميا 107 · إيفا شوب 102 · 10.8 108 · نون 189",
+  "av": "متوفر: إيفا شوب 102 · جوميا 107 · 10.8 108 · نون 189",
   "ck": "<span class=\"ok\" role=\"img\" aria-label=\"الأسعار اتأكدت في ٣١ ديسمبر ٢٠٢٦\">&#10003;</span> اتفحص في ٣١ ديسمبر ٢٠٢٦: بعض المتاجر اللي بتبيعه · الباقي آخر فحص لهم: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
   "nameNorm": "شامبو ايفا اوبتيموم كير هايدريتنج 350 مل eva optimum care hydrating blend berries scent shampoo, 350ml ايفا 350ml eva",
   "cat": "العناية بالشعر",
   "concerns": "ترطيب",
-  "stores": "jumia eva 108 noon",
+  "stores": "eva jumia 108 noon",
   "gap": 87.0
  },
  {
@@ -4112,7 +4112,7 @@
   "nameNorm": "شامبو انليفن بالتوت والتفاح الاحمر 500 مل enliven raspberry & red apple shampoo 500ml انليفن 500ml enliven",
   "cat": "العناية بالشعر",
   "concerns": "ترطيب",
-  "stores": "oxygen jumia",
+  "stores": "oxygen jumia jumia",
   "gap": 25.0
  },
  {
@@ -6079,14 +6079,14 @@
   "ptn": "349",
   "lb": "آخر سعر شفناه:",
   "sn": "نون",
-  "av": "متوفر: جوميا 375 · نون 349 · سيف 375 · العزبي 375",
+  "av": "متوفر: نون 349 · جوميا 375 · سيف 375 · العزبي 375",
   "ck": "<span class=\"ok\" role=\"img\" aria-label=\"الأسعار اتأكدت في ٣١ ديسمبر ٢٠٢٦\">&#10003;</span> اتفحص في ٣١ ديسمبر ٢٠٢٦: بعض المتاجر اللي بتبيعه · الباقي آخر فحص لهم: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
   "nameNorm": "سبراي سيروم كابيكسي ضد القشره 120 مل capixy anti- dandruff serum spray 120ml كابيكسي 120ml capixy",
   "cat": "العناية بالبشرة",
   "concerns": "قشرة",
-  "stores": "jumia noon seif ezaby",
+  "stores": "noon jumia seif ezaby",
   "gap": 26.0
  },
  {
@@ -6401,7 +6401,7 @@
   "nameNorm": "اكتيفيتور كيرلي ذا هير اديكت فروز اوف 250 مل the hair addict frizz off curl activator 250ml ذا هير اديكت 250ml the hair addict",
   "cat": "العناية بالشعر",
   "concerns": "تمويج",
-  "stores": "108",
+  "stores": "108 jumia",
   "gap": 58.0
  },
  {
@@ -7367,7 +7367,7 @@
   "nameNorm": "شامبو البيسين c1 بالكافيين 250 مل alpecin caffeine shampoo c1 البيسين 250ml alpecin",
   "cat": "العناية بالشعر",
   "concerns": "",
-  "stores": "jumia",
+  "stores": "jumia jumia",
   "gap": 47.0
  },
  {
@@ -7556,7 +7556,7 @@
   "nameNorm": "كريم سيرافي المرطب 177 مل cerave moisturizing cream 177ml for dry to very dry skin سيرافي 177ml cerave",
   "cat": "العناية بالبشرة",
   "concerns": "ترطيب",
-  "stores": "noon oxygen jumia",
+  "stores": "noon oxygen jumia jumia",
   "gap": 43.45
  },
  {
@@ -8585,7 +8585,7 @@
   "nameNorm": "جل افين كلينانس المنظف 200 مل avène cleanance cleansing gel افين 200ml avène",
   "cat": "العناية بالبشرة",
   "concerns": "",
-  "stores": "ezaby jumia",
+  "stores": "ezaby jumia jumia",
   "gap": 170.0
  },
  {
@@ -8599,14 +8599,14 @@
   "ptn": "740",
   "lb": "آخر سعر شفناه:",
   "sn": "نون",
-  "av": "متوفر: نون 740 · جوميا 799 · نون 740 · نون 750",
+  "av": "متوفر: نون 740 · نون 740 · نون 750 · جوميا 799",
   "ck": "مفيش متجر اتفحص في ٣١ ديسمبر ٢٠٢٦ · آخر فحص: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
   "nameNorm": "تونر ذا اورديناري حمض الجليكوليك 7% 240 مل the ordinary glycolic acid 7% toning solution ذا اورديناري 240ml the ordinary",
   "cat": "العناية بالبشرة",
   "concerns": "",
-  "stores": "noon jumia",
+  "stores": "noon noon noon jumia",
   "gap": 59.0
  },
  {
@@ -8879,7 +8879,7 @@
   "nameNorm": "غسول سيرافي المرطب 473 مل cerave hydrating cleanser for normal to dry skin 473ml سيرافي 473ml cerave",
   "cat": "العناية بالبشرة",
   "concerns": "ترطيب",
-  "stores": "108 noon ezaby oxygen jumia",
+  "stores": "108 noon ezaby oxygen jumia jumia",
   "gap": 240.0
  },
  {
@@ -9803,7 +9803,7 @@
   "nameNorm": "كريم لاروش بوزيه انثيليوس ايج كوركت spf 50 – 50 مل la roche posay anthelios spf50+ age correct cream 50ml لاروش بوزيه 50ml lrp",
   "cat": "العناية بالبشرة",
   "concerns": "صن بلوك",
-  "stores": "noon",
+  "stores": "noon jumia",
   "gap": 96.4
  },
  {
@@ -10048,14 +10048,14 @@
   "ptn": "1535.78",
   "lb": "آخر سعر شفناه:",
   "sn": "جوميا",
-  "av": "متوفر: جوميا 1535.78 · أوكسجين 1795 · جوميا 1535.78",
+  "av": "متوفر: جوميا 1535.78 · جوميا 1535.78 · أوكسجين 1795",
   "ck": "مفيش متجر اتفحص في ٣١ ديسمبر ٢٠٢٦ · آخر فحص: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
   "nameNorm": "واقي شمس بيوديرما ببيجمنت بيو 40 مل bioderma pigmentbio daily care spf50+ 40ml بيوديرما 40ml bioderma",
   "cat": "العناية بالبشرة",
   "concerns": "صن بلوك",
-  "stores": "jumia oxygen",
+  "stores": "jumia jumia oxygen",
   "gap": 259.22
  },
  {
