@@ -10601,7 +10601,7 @@
   "nameNorm": "بندولين بلَس زيت شعر اطفال ١٢٠ مل penduline",
   "cat": "عناية بالأطفال",
   "concerns": "",
-  "stores": "other oxygen",
+  "stores": "108 oxygen",
   "gap": 60.0
  },
  {
@@ -10664,7 +10664,7 @@
   "nameNorm": "جونسون زيت بيبي ٢٠٠ مل johnson&#x27;s",
   "cat": "عناية بالأطفال",
   "concerns": "",
-  "stores": "noon other",
+  "stores": "noon 108",
   "gap": 8.4
  },
  {
@@ -10685,7 +10685,7 @@
   "nameNorm": "جونسون زيت بيبي سليب تايم ٢٠٠ مل johnson&#x27;s",
   "cat": "عناية بالأطفال",
   "concerns": "",
-  "stores": "noon other",
+  "stores": "noon 108",
   "gap": 8.4
  },
  {
@@ -10979,7 +10979,7 @@
   "nameNorm": "ايفا صن اند سي كيدز لوشن واقي شمس ٢٠٠ مل spf50+ eva",
   "cat": "عناية بالأطفال",
   "concerns": "",
-  "stores": "other",
+  "stores": "eva",
   "gap": 0
  },
  {
@@ -11000,7 +11000,7 @@
   "nameNorm": "ايفا صن اند سي كيدز لوشن واقي شمس ١٠٠ مل spf50+ eva",
   "cat": "عناية بالأطفال",
   "concerns": "",
-  "stores": "other",
+  "stores": "eva",
   "gap": 0
  },
  {
