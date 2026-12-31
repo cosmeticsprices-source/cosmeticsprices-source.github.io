@@ -212,7 +212,7 @@ bdi{unicode-bidi:isolate}
     a.dataset.concerns = r.concerns;
     a.dataset.stores = r.stores;
     a.innerHTML = '<a class="res-thumb" href="' + r.href + '" aria-hidden="true" tabindex="-1">' +
-      '<img src="' + r.img + '" alt="" width="400" height="400" loading="lazy" decoding="async"></a>' +
+      '<img src="' + r.img + '" alt="' + esc(r.name) + '" width="400" height="400" loading="lazy" decoding="async"></a>' +
       '<div class="res-body">' +
       '<a class="res-name" href="' + r.href + '">' + esc(r.name) + '</a>' +
       '<p class="res-sub">' + esc(r.sub) + '</p>' +

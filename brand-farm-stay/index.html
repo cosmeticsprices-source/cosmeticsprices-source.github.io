@@ -174,7 +174,7 @@ bdi{unicode-bidi:isolate}
 <div class="search" style="margin-top:16px"><label for="q" class="glabel">اكتب اسم المنتج أو الماركة</label>
 <input id="q" type="search" autocomplete="off" placeholder="دوّر جوه فارم ستاي"></div>
 <div class="bar"><span class="count" id="count">١ نتيجة، مرتبة حسب السعر المعروض</span></div>
-<div id="results"><article class="res" data-price="305" data-name="فارم ستاي الو فيرا بيرفكت صن كريم spf 50+ ٧٠ جم farm stay aloe perfect sun cream spf 50+ 70g فارم ستاي 70g farm stay" data-cat="العناية بالبشرة" data-concerns="واقي شمس|ترطيب" data-stores="108 oxygen"><a class="res-thumb" href="/p-648/" aria-hidden="true" tabindex="-1"><img src="/img/648.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></a><div class="res-body"><a class="res-name" href="/p-648/">فارم ستاي ألو فيرا بيرفكت صن كريم SPF 50+ ٧٠ جم</a><p class="res-sub">فارم ستاي · العناية بالبشرة · 70g</p><p class="res-best"><span class="lb">أرخص سعر بين اللي فحصناه في ٣٠ ديسمبر ٢٠٢٦:</span> <bdi class="pr">305</bdi><span class="cur-big"> ج.م</span> <span class="st">في 108 من 10.8</span></p><p class="avail-line">متوفر: 10.8 305 · أوكسجين 500</p><p class="checked"><span class="ok" role="img" aria-label="الأسعار اتأكدت في ٣٠ ديسمبر ٢٠٢٦">&#10003;</span> اتفحص في ٣٠ ديسمبر ٢٠٢٦: كل المتاجر اللي بتبيعه</p></div></article></div>
+<div id="results"><article class="res" data-price="305" data-name="فارم ستاي الو فيرا بيرفكت صن كريم spf 50+ ٧٠ جم farm stay aloe perfect sun cream spf 50+ 70g فارم ستاي 70g farm stay" data-cat="العناية بالبشرة" data-concerns="واقي شمس|ترطيب" data-stores="108 oxygen"><a class="res-thumb" href="/p-648/" aria-hidden="true" tabindex="-1"><img src="/img/648.jpg" alt="فارم ستاي ألو فيرا بيرفكت صن كريم SPF 50+ ٧٠ جم" width="400" height="400" loading="lazy" decoding="async"></a><div class="res-body"><a class="res-name" href="/p-648/">فارم ستاي ألو فيرا بيرفكت صن كريم SPF 50+ ٧٠ جم</a><p class="res-sub">فارم ستاي · العناية بالبشرة · 70g</p><p class="res-best"><span class="lb">أرخص سعر بين اللي فحصناه في ٣٠ ديسمبر ٢٠٢٦:</span> <bdi class="pr">305</bdi><span class="cur-big"> ج.م</span> <span class="st">في 108 من 10.8</span></p><p class="avail-line">متوفر: 10.8 305 · أوكسجين 500</p><p class="checked"><span class="ok" role="img" aria-label="الأسعار اتأكدت في ٣٠ ديسمبر ٢٠٢٦">&#10003;</span> اتفحص في ٣٠ ديسمبر ٢٠٢٦: كل المتاجر اللي بتبيعه</p></div></article></div>
 <button type="button" class="btn" id="more" hidden>اعرض ٦٠ كمان</button>
 </div>
 <div class="group"><div class="links"><a class="lbtn" href="/brands/">كل الماركات</a><a class="lbtn ghost" href="/">رجوع للبحث</a></div></div>
@@ -213,7 +213,7 @@ bdi{unicode-bidi:isolate}
     a.dataset.concerns = r.concerns;
     a.dataset.stores = r.stores;
     a.innerHTML = '<a class="res-thumb" href="' + r.href + '" aria-hidden="true" tabindex="-1">' +
-      '<img src="' + r.img + '" alt="" width="400" height="400" loading="lazy" decoding="async"></a>' +
+      '<img src="' + r.img + '" alt="' + esc(r.name) + '" width="400" height="400" loading="lazy" decoding="async"></a>' +
       '<div class="res-body">' +
       '<a class="res-name" href="' + r.href + '">' + esc(r.name) + '</a>' +
       '<p class="res-sub">' + esc(r.sub) + '</p>' +
