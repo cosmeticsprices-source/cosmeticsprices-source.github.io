@@ -167,6 +167,95 @@ bdi{unicode-bidi:isolate}
 @media(max-width:480px){nav.site, .site{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:2px;margin:14px 0 4px}nav.site a, .site a{flex:0 0 auto;padding:10px 9px;font-size:14px}nav.site::-webkit-scrollbar, .site::-webkit-scrollbar{display:none}}
 </style>
 <script>/*bk-outbound*/(function(){try{function num(t){try{if(!t)return null;t=t.replace(/[\u0660-\u0669]/g,function(d){return String(d.charCodeAt(0)-1632);}).replace(/[\u06F0-\u06F9]/g,function(d){return String(d.charCodeAt(0)-1776);}).replace(/\u066B/g,".");var m=t.replace(/[,\u066C]/g,"").match(/\d+(?:\.\d+)?/);return m?parseFloat(m[0]):null;}catch(e){return null;}}function fire(a){try{if(typeof gtag!=="function")return;var li=a.closest?a.closest("li"):null,sp=li?li.querySelector(".sp"):null;var p=num(sp?sp.textContent:"");var d={product_id:a.getAttribute("data-product")||"",store:a.getAttribute("data-store")||"",displayed_price:p===null?"":p,store_position:parseInt(a.getAttribute("data-position")||"0",10),in_stock:!(li&&li.classList.contains("oos")),is_best:!!(li&&li.classList.contains("best")),affiliate:!!(a.classList.contains("aff")),page:location.pathname,transport_type:"beacon"};gtag("event","outbound_click",d);}catch(e){}}function pick(e){var a=e.target&&e.target.closest?e.target.closest("a[data-store][data-product]"):null;if(a)fire(a);}document.addEventListener("click",pick,true);document.addEventListener("auxclick",pick,true);}catch(e){}})();</script>
+<style id="v2">/* بكام؟ — الشكل الجديد v2: روز #A63E63 أكسنت · ورد فاتح #F7E4E9 للأسطح · تيل #0B6F66 للسعر بس */
+:root{
+  --rose:#A63E63; --soft:#F7E4E9; --soft2:#F7E4E9; --page:#FDFBFC;
+  --line:#EFDCE2; --ink:#1C1A19; --ink2:#6B6560; --ink3:#6B6560;
+  --plum:#1C1A19; --ok:#A63E63; --teal:#0B6F66;
+}
+html,body{background:var(--page)}
+body::before{content:"";position:fixed;inset-block-start:0;inset-inline:0;height:4px;background:var(--rose);z-index:80}
+.card{background:transparent;box-shadow:none;border-radius:0;padding:20px 14px 96px}
+.wrap{max-width:560px;margin:0 auto;padding:6px 14px 0}
+h1{font-size:21px;line-height:1.5;margin:12px 0 4px}
+h2,.gh{color:var(--rose)}
+.gh{font-size:20px;margin:2px 0 10px}
+.crumb{font-size:12.5px;color:var(--ink2)}
+nav.site .glabel{color:var(--rose)}
+nav.site a{color:var(--ink2)}
+.lk.buy,.lk.aff{background:var(--rose);border-color:var(--rose);color:#fff !important}
+.lk{color:var(--rose)}
+.logo span,.brand-strip .bchip b{color:var(--rose)}
+nav.site a[aria-current]{color:var(--rose);border-bottom-color:var(--rose);font-weight:800}
+.btn{border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:44px}
+.btn[aria-pressed="true"]{background:var(--rose);border-color:var(--rose);color:#fff}
+.pg.on{background:var(--rose);border-color:var(--rose);color:#fff}
+.lbtn{border-color:var(--rose);color:var(--rose)}
+.tag{background:var(--soft);color:var(--rose)}
+.stores .tag.sz{background:#F3EFF0;color:var(--ink2)}
+.stores li.oos .sp,.stores li.oos .sp bdi,.stores li.oos .sp .cur{color:var(--ink2)}
+.stores li.missing .sp,.stores li.missing .sp bdi{color:var(--ink2)}
+.tag.best{background:var(--ink);color:#fff}
+.res,.pcard,.story,.b,.cmpwrap,.note{border:1px solid var(--line);background:#fff;border-radius:18px}
+.res-thumb,.hero-img,.ph{background:var(--soft)}
+.cmp th{background:var(--soft);color:var(--rose)}
+/* الأرقام كلها تيل — الروز ممنوع يلمس رقم */
+.hpr,.hcur,.res-best .pr,.cur-big,.per,.sp bdi,.mp bdi,.hero-price .hna{color:var(--teal)}
+.stores li.best .sp,.stores li.best .sp bdi,.stores li.best .sp .cur{color:var(--teal)}
+
+/* ===== صفحة المنتج ===== */
+.hero-price{display:block;background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--teal);
+  border-radius:18px;padding:12px 16px 14px;margin:14px 0 0}
+.hero-price .hlb{display:block;font-size:12px;color:var(--ink2);margin:0 0 2px}
+.hero-price .hpr{font-size:38px;line-height:1.15;letter-spacing:-.5px}
+.hero-price .hcur{font-size:15px;font-weight:700}
+.hero-price .hst{display:block;margin-top:5px;font-size:13px;color:var(--ink)}
+.hero-cta{margin:12px 0 0}
+.hero-cta .lk.buy{width:100%;min-height:52px;border-radius:14px;font-size:15.5px}
+.hero{margin:16px 0 10px}
+.hero-img{max-width:100%;border-radius:20px;border:1px solid var(--line);padding:6px}
+.intro{font-size:13.5px;line-height:1.95;color:#2B2622}
+
+.stores{display:block;margin:14px 0 0}
+.stores li{display:grid;grid-template-columns:1fr auto;gap:3px 10px;align-items:center;
+  padding:13px 14px;border-radius:16px;margin:0 0 10px;background:#fff;border:1px solid var(--line)}
+.stores li .sn{grid-area:1/1;min-width:0;max-width:none;font-size:15px;font-weight:800;color:var(--ink)}
+.stores li .sn .sl{display:none;font-size:11px;color:var(--ink2);font-weight:600;margin-top:2px}
+.stores li.best.cheap .sn::before{content:"الأرخص";display:inline-block;background:var(--ink);color:#fff;
+  font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:6px;margin-inline-end:6px;vertical-align:middle}
+.stores li .sp{grid-area:1/2;font-size:22px;font-weight:800;white-space:nowrap;justify-self:end}
+.stores li .sp .cur{font-size:12px;font-weight:700;color:var(--ink2);margin-inline-start:2px}
+.stores li .tag{grid-area:2/2;justify-self:end;font-size:11px}
+.stores li .dt{grid-area:2/1;font-size:11.5px;color:var(--ink2);display:block;line-height:1.7}
+.stores li .lk.buy,.stores li .lk{grid-area:3/1/3/3;margin:9px 0 0;width:100%;min-height:46px;
+  border-radius:12px;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center;
+  text-decoration:none}
+.stores li .lk:not(.buy){background:transparent;color:var(--ink2);border:1px solid var(--line);font-weight:700}
+.stores li.best{border:1.5px solid var(--teal);background:#F4F9F8}
+.stores li.oos,.stores li.missing{background:#FBF7F8;border-style:solid}
+.stores li.oos .sp,.stores li.missing .sp{color:var(--ink2);font-weight:700}
+.stores .tag.low,.stores .stale{display:none}
+.stores .oostag{background:#F3E7EA;color:#7A3448}
+
+.affnote{font-size:11.5px;color:var(--ink3)}
+.checked.big{font-size:12.5px;color:var(--ink2);font-weight:600}
+.more .mp,.mp{color:var(--ink2)}
+
+/* الشريط السفلي الثابت */
+.dock{position:fixed;inset-inline:0;bottom:0;background:rgba(255,255,255,.97);
+  border-top:1px solid var(--line);box-shadow:0 -6px 22px rgba(28,26,25,.06);z-index:90}
+.dock .in{max-width:560px;margin:0 auto;padding:9px 14px 13px;display:flex;align-items:center;gap:12px}
+.dock .p{font-size:20px;font-weight:800;color:var(--teal);white-space:nowrap;line-height:1.1}
+.dock .p small{display:block;font-size:11px;color:var(--ink2);font-weight:700}
+.dock .lk.buy{flex:1;min-height:50px;border-radius:14px;font-size:15px}
+
+/* صفحات الماركة والرئيسية */
+.brand-cta .lk.buy{display:flex;width:100%;min-height:50px;border-radius:14px;font-size:15px}
+.brand-strip .bchip,.chips .btn,.bchip{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.res-best .lb{background:var(--soft);color:var(--rose)}
+.res-name:hover{color:var(--rose)}
+.pager a.pg{color:var(--ink)}
+</style>
 </head>
 <body>
 <div class="wrap"><div class="card">
@@ -177,8 +266,9 @@ bdi{unicode-bidi:isolate}
 <div class="hero"><a class="hero-img" href="/p-490/" aria-hidden="true" tabindex="-1"><img src="/img/490.jpg" alt="سيروم ديرما تن فيتامين سي 20% سوبر جلوينج باور" width="400" height="400" loading="eager" fetchpriority="high" decoding="async"></a></div>
 <p class="intro">سيروم ديرما تن فيتامين سي 20% سوبر جلوينج باور من ديرما تن: غير متاح دلوقتي في المتاجر اللي بنتابعها. آخر سعر شفناه 270 ج.م في نون (آخر فحص ٣٠ ديسمبر ٢٠٢٦). بنشوف المتاجر المصرية كل فترة، وأول ما يرجع هنكتب سعره هنا بتاريخه.</p>
 
-<ul class="stores"><li class=""><span class="sn">نون</span><span class="sp"><bdi>270</bdi> <span class="cur">ج.م</span></span><a class="lk buy" href="https://www.noon.com/egypt-ar/vitamin-c-20-derma-ten-super-glowing-power/Z7B785CCCD44591B91BABZ/p/" rel="nofollow noopener" target="_blank" data-store="noon" data-product="490" data-position="1">اشتري من نون — 270 ج.م</a><span class="dt">آخر فحص: ٣٠ ديسمبر ٢٠٢٦ · التوفر من JSON-LD المتجر <span class="ok" role="img" aria-label="السعر اتأكد في ٣٠ ديسمبر ٢٠٢٦">&#10003;</span></span></li><li class="missing" data-absent="unverified"><span class="sn">جوميا</span><span class="sp">مفيش عرض مسجّل عندنا من جوميا</span></li><li class="missing" data-absent="unverified"><span class="sn">10.8</span><span class="sp">مفيش عرض مسجّل عندنا من 10.8</span></li><li class="missing" data-absent="unverified"><span class="sn">سيف</span><span class="sp">مفيش عرض مسجّل عندنا من سيف</span></li><li class="missing" data-absent="unverified"><span class="sn">العزبي</span><span class="sp">مفيش عرض مسجّل عندنا من العزبي</span></li><li class="missing" data-absent="unverified"><span class="sn">أوكسجين</span><span class="sp">مفيش عرض مسجّل عندنا من أوكسجين</span></li><li class="missing" data-absent="unverified"><span class="sn">إيفا شوب</span><span class="sp">مفيش عرض مسجّل عندنا من إيفا شوب</span></li></ul>
-<p class="checked big"><span class="ok" role="img" aria-label="الأسعار اتأكدت في ٣٠ ديسمبر ٢٠٢٦">&#10003;</span> اتفحص في ٣٠ ديسمبر ٢٠٢٦: كل المتاجر اللي بتبيعه</p>
+<div class="gh">مقارنة الأسعار</div>
+<ul class="stores"><li class=""><span class="sn">نون</span><span class="sp"><bdi>270</bdi> <span class="cur">ج.م</span></span><a class="lk buy" href="https://www.noon.com/egypt-ar/vitamin-c-20-derma-ten-super-glowing-power/Z7B785CCCD44591B91BABZ/p/" rel="nofollow noopener" target="_blank" data-store="noon" data-product="490" data-position="1">اشتري من نون — 270 ج.م</a><span class="dt">آخر فحص: ٣٠ ديسمبر ٢٠٢٦ <span class="ok" role="img" aria-label="السعر اتأكد في ٣٠ ديسمبر ٢٠٢٦">&#10003;</span></span></li><li class="missing" data-absent="unverified"><span class="sn">جوميا</span><span class="sp">مفيش عرض مسجّل عندنا من جوميا</span></li><li class="missing" data-absent="unverified"><span class="sn">10.8</span><span class="sp">مفيش عرض مسجّل عندنا من 10.8</span></li><li class="missing" data-absent="unverified"><span class="sn">سيف</span><span class="sp">مفيش عرض مسجّل عندنا من سيف</span></li><li class="missing" data-absent="unverified"><span class="sn">العزبي</span><span class="sp">مفيش عرض مسجّل عندنا من العزبي</span></li><li class="missing" data-absent="unverified"><span class="sn">أوكسجين</span><span class="sp">مفيش عرض مسجّل عندنا من أوكسجين</span></li><li class="missing" data-absent="unverified"><span class="sn">إيفا شوب</span><span class="sp">مفيش عرض مسجّل عندنا من إيفا شوب</span></li></ul>
+<p class="checked big"><span class="ok" role="img" aria-label="اتأكدنا">&#10003;</span> آخر فحص للأسعار: ٣٠ ديسمبر ٢٠٢٦</p>
 <div class="note" style="margin-top:14px"><b>السعر النهائي وقت الدفع</b><p>كل سعر هنا آخر سعر شفناه على صفحة المتجر، وجنب كل متجر تاريخ آخر فحص له. السعر مش شامل الشحن، والنهائي هو اللي بيظهر وقت الدفع.</p></div>
 </div>
 <div class="group"><div class="links"><a class="lbtn" href="/brand-derma-ten/">كل منتجات ديرما تن</a><a class="lbtn ghost" href="/">رجوع للبحث</a></div></div>
