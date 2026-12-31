@@ -206,11 +206,136 @@ bdi{unicode-bidi:isolate}
  .cmpwrap{display:none}.cards{display:block;margin-top:12px}}
 @media(max-width:600px){.cmp{font-size:12.5px}.cmp th,.cmp td{padding:9px 7px}}
 </style>
+<style id="v2">/* بكام؟ — الشكل الجديد v2: روز #A63E63 أكسنت · ورد فاتح #F7E4E9 للأسطح · تيل #0B6F66 للسعر بس */
+:root{
+  --rose:#A63E63; --soft:#F7E4E9; --soft2:#F7E4E9; --page:#FDFBFC;
+  --line:#EFDCE2; --ink:#1C1A19; --ink2:#6B6560; --ink3:#6B6560;
+  --plum:#1C1A19; --ok:#A63E63; --teal:#0B6F66;
+}
+html,body{background:var(--page)}
+body::before{content:"";position:fixed;inset-block-start:0;inset-inline:0;height:4px;background:var(--rose);z-index:80}
+.card{background:transparent;box-shadow:none;border-radius:0;padding:20px 14px 96px}
+.wrap{max-width:560px;margin:0 auto;padding:6px 14px 0}
+h1{font-size:21px;line-height:1.5;margin:12px 0 4px}
+h2,.gh{color:var(--rose)}
+.gh{font-size:20px;margin:2px 0 10px}
+.crumb{font-size:12.5px;color:var(--ink2)}
+nav.site{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+nav.site::-webkit-scrollbar{display:none}
+nav.site a{flex:0 0 auto}
+nav.site .glabel{color:var(--rose)}
+nav.site a{color:var(--ink2)}
+.lk.buy,.lk.aff{background:var(--rose);border-color:var(--rose);color:#fff !important;
+  display:block;width:100%;box-sizing:border-box;white-space:normal;text-align:center;
+  line-height:1.35;height:auto;padding:13px 12px;max-width:100%;
+  text-decoration:none !important;font-variant-numeric:normal}
+.lk{color:var(--rose)}
+.logo span,.brand-strip .bchip b{color:var(--rose)}
+nav.site a[aria-current]{color:var(--rose);border-bottom-color:var(--rose);font-weight:800}
+.btn{border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:44px}
+.btn[aria-pressed="true"]{background:var(--rose);border-color:var(--rose);color:#fff}
+.pg.on{background:var(--rose);border-color:var(--rose);color:#fff}
+.lbtn{border-color:var(--rose);color:var(--rose)}
+.tag{background:var(--soft);color:var(--rose)}
+.stores .tag.sz{background:#F3EFF0;color:var(--ink2)}
+.stores li.oos .sp,.stores li.oos .sp bdi,.stores li.oos .sp .cur{color:var(--ink2)}
+.stores li.missing .sp,.stores li.missing .sp bdi{color:var(--ink2)}
+.tag.best{background:var(--ink);color:#fff}
+.res.noimg{grid-template-columns:1fr}
+.res.noimg .res-thumb{display:none}
+.res,.pcard,.story,.b,.cmpwrap,.note{border:1px solid var(--line);background:#fff;border-radius:18px}
+.res-thumb,.hero-img,.ph{background:var(--soft)}
+.cmp th{background:var(--soft);color:var(--rose)}
+/* الأرقام كلها تيل — الروز ممنوع يلمس رقم */
+.hpr,.hcur,.res-best .pr,.cur-big,.per,.sp bdi,.mp bdi,.hero-price .hna{color:var(--teal)}
+.stores li.best .sp,.stores li.best .sp bdi,.stores li.best .sp .cur{color:var(--teal)}
+
+/* ===== صفحة المنتج ===== */
+.hero-price{display:block;background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--teal);
+  border-radius:18px;padding:12px 16px 14px;margin:14px 0 0}
+.hero-price .hlb{display:block;font-size:12px;color:var(--ink2);margin:0 0 2px}
+.hero-price .hpr{font-size:38px;line-height:1.15;letter-spacing:-.5px}
+.hero-price .hcur{font-size:15px;font-weight:700}
+.hero-price .hst{display:block;margin-top:5px;font-size:13px;color:var(--ink)}
+.hero-cta{margin:12px 0 0}
+.hero-cta .lk.buy{display:block;width:100%;min-height:52px;border-radius:14px;font-size:15.5px;padding:15px 12px}
+.hero{margin:16px 0 10px}
+.hero-img{max-width:100%;border-radius:20px;border:1px solid var(--line);padding:6px}
+.intro{font-size:13.5px;line-height:1.95;color:#2B2622}
+
+.stores{display:block;margin:14px 0 0}
+.stores li{display:grid;grid-template-columns:1fr auto;gap:3px 10px;align-items:center;
+  padding:13px 14px;border-radius:16px;margin:0 0 10px;background:#fff;border:1px solid var(--line)}
+.stores li .sn{grid-area:1/1;min-width:0;max-width:none;font-size:15px;font-weight:800;color:var(--ink)}
+.stores li .sn .sl{display:none;font-size:11px;color:var(--ink2);font-weight:600;margin-top:2px}
+.stores li.best .sn::before{content:"الأرخص المتحقق";display:inline-block;background:var(--ink);color:#fff;
+  font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:6px;margin-inline-end:6px;vertical-align:middle}
+.stores li .sp{grid-area:1/2;font-size:22px;font-weight:800;white-space:nowrap;justify-self:end}
+.stores li .sp .cur{font-size:12px;font-weight:700;color:var(--ink2);margin-inline-start:2px}
+.stores li .tag{grid-area:2/2;justify-self:end;font-size:11px}
+.stores li .dt{grid-area:2/1;font-size:11.5px;color:var(--ink2);display:block;line-height:1.7}
+.stores li .lk.buy,.stores li .lk{grid-column:1/-1;margin:9px 0 0;width:100%;min-height:46px;
+  border-radius:12px;font-size:14px;font-weight:800;display:block;text-align:center;padding:13px 12px;
+  box-sizing:border-box;text-decoration:none}
+.stores li .lk:not(.buy){background:transparent;color:var(--ink2);border:1px solid var(--line);font-weight:700}
+.stores li.best{border:1.5px solid var(--teal);background:#F4F9F8}
+.stores li.oos,.stores li.missing{background:#FBF7F8;border-style:solid}
+.stores li.oos .sp,.stores li.missing .sp{color:var(--ink2);font-weight:700}
+.stores .tag.low,.stores .stale{display:none}
+.stores .oostag{background:#F3E7EA;color:#7A3448}
+
+.affnote{font-size:11.5px;color:var(--ink3)}
+.checked.big{font-size:12.5px;color:var(--ink2);font-weight:600}
+.more .mp,.mp{color:var(--ink2)}
+
+/* سطر الصف الأرخص غير المتأكد */
+.stores li .note-stale{grid-column:1/-1;margin:10px 0 0;font-size:12px;font-weight:700;color:#8A5A00}
+
+/* سطر التوفير فوق الزرار */
+.stores li .save{grid-column:1/-1;margin:10px 0 0;font-size:12.5px;font-weight:700;color:var(--ink)}
+.stores li .save b{color:var(--teal);font-weight:800}
+.stores li .save b.who{color:var(--ink)}
+
+/* الشريط السفلي الثابت */
+.dock{position:fixed;inset-inline:0;bottom:0;background:rgba(255,255,255,.97);
+  border-top:1px solid var(--line);box-shadow:0 -6px 22px rgba(28,26,25,.06);z-index:90}
+.dock .in{max-width:560px;margin:0 auto;padding:9px 14px 13px;display:flex;align-items:center;gap:12px}
+.dock .p{font-size:20px;font-weight:800;color:var(--teal);white-space:nowrap;line-height:1.1}
+.dock .p small{display:block;font-size:11px;color:var(--ink2);font-weight:700}
+.dock .lk.buy{flex:1;display:block;min-height:50px;border-radius:14px;font-size:15px;padding:15px 12px;text-align:center}
+
+/* صفحات الماركة والرئيسية */
+.brand-cta .lk.buy{display:block;width:100%;min-height:50px;border-radius:14px;font-size:15px;
+  white-space:normal;text-align:center;line-height:1.35;padding:14px 14px;overflow-wrap:anywhere}
+.brand-strip .bchip,.chips .btn,.bchip{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.res-best .lb{background:var(--soft);color:var(--rose);font-size:11px;white-space:normal;max-width:100%;line-height:1.5}
+.res-name:hover{color:var(--rose)}
+.pager a.pg{color:var(--ink)}
+
+/* ==== سطر عمولة الفوتر (الصياغة المعتمدة) ==== */
+.jforce{margin:16px 0 0;padding:12px 14px;background:#F7E4E9;border:1px solid #EFCBD6;border-radius:10px;font-size:13px;line-height:1.65;color:#5b5350;text-align:center}
+.jforce a{color:#A63E63;font-weight:700;text-decoration:none;border-bottom:1.5px solid #A63E63;padding-bottom:1px}
+.jforce b{font-weight:800;color:#A63E63}
+.jforce span{display:inline}
+/* ==== تاريخ الفحص القديم (٤٨+ ساعة) ==== */
+.stalebar{margin:12px 0 0;padding:11px 13px;background:#F7E4E9;border:1px solid #EFCBD6;border-inline-start:4px solid #A63E63;border-radius:8px;font-size:12.5px;line-height:1.6;color:#5b5350}
+.stalebar b{color:#3f3936;font-weight:800}
+.stores .dt.old{background:#F7E4E9;color:#3f3936;font-weight:700;padding:3px 8px;border-radius:6px;font-size:11.5px}
+.stores .dt .old48{font-style:normal;font-weight:800;color:#7A3448;display:inline-block;margin-inline-start:4px}
+.jforce.jf-dock{margin-bottom:56px}
+/* النافيجيشن: ٥ عناصر — يلتف على سطرين بدل ما يتقص */
+nav.site,.site{flex-wrap:wrap;overflow-x:visible;gap:0;row-gap:0;margin:14px 0 4px}
+nav.site a,.site a{flex:0 0 auto;padding:9px 8px;font-size:13.5px}
+/* شيب المخزون القليل — يبان للزائر */
+.stores .tag.stk{display:inline-block;background:#FFF3E2;color:#8A5A00;font-weight:800;border:1px solid #F0DCC0}
+/* الشيبـات في صف المتجر: كل واحد في سطره بدل ما يركبوا فوق بعض */
+.stores li .tag{grid-area:auto/2;justify-self:end}
+</style>
 </head>
 <body>
 <div class="wrap"><div class="card">
 <p class="crumb"><a href="/">بكام؟<span class="dash" aria-hidden="true"></span></a></p>
-<nav class="site" aria-label="صفحات الموقع"><a href="/">دوّر على سعر</a><a href="/brands/">الماركات</a><a href="/benefits/">بالفايدة</a></nav>
+<nav class="site" aria-label="صفحات الموقع"><a href="/">دوّر على سعر</a><a href="/brands/">الماركات</a><a href="/benefits/">بالفايدة</a><a href="/all/">كل الصفحات</a></nav>
 <div class="group"><div class="glabel">المادة الفعالة · نياسيناميد</div><h1>نياسيناميد — المستورد والمصري، والفرق في السعر</h1>
 <p class="intro">التلاتة فيهم نياسيناميد، والتلاتة ٣٠ مل. المصري مش بيعلن تركيزه. والمستوردين بيعلنوا ١٠%. الأرخص ٢٤٣، وأغلى واحد ٦٩٠ — فرق ٤٤٧ جنيه. إحنا بنقول الأرقام، والقرار ليك. آخر فحص: ٣١ ديسمبر ٢٠٢٦.</p>
 <!-- photo credit: Pexels · photo by Alexander Krivitskiy · Pexels License (free for commercial use, no attribution required) · https://www.pexels.com/photo/a-woman-s-face-10658350/ -->
@@ -218,8 +343,8 @@ bdi{unicode-bidi:isolate}
 <section class="story"><h2>النياسيناميد — إيه الحكاية</h2><div class="grid"><div class="b"><b>إيه هي</b><p>النياسيناميد شكل من فيتامين ب٣. بيدخل في كريمات وسيرومات كتير، ومش مقشر ومش حمض — عشان كده بيتحط في روتينات كتير.</p></div><div class="b"><b>بتُستخدم في إيه</b><p>البراندات بتكتب عليه توحيد لون البشرة · تقليل مظهر المسام · ترطيب. إحنا بننقل اللي هما بيقولوه — مش تأكيد منّنا، ومش وعد بنتيجة.</p><div class="pills"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9.3" cy="12" r="5.6"/><circle cx="14.7" cy="12" r="5.6"/></svg>توحيد اللون</span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6.5" cy="6.5" r="1.7"/><circle cx="12" cy="6.5" r="1.7"/><circle cx="17.5" cy="6.5" r="1.7"/><circle cx="6.5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="17.5" cy="12" r="1.7"/><circle cx="6.5" cy="17.5" r="1.7"/><circle cx="12" cy="17.5" r="1.7"/><circle cx="17.5" cy="17.5" r="1.7"/></svg>المسام</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3.4c3.4 4.3 5.6 7 5.6 9.4a5.6 5.6 0 0 1-11.2 0c0-2.4 2.2-5.1 5.6-9.4z"/></svg>الترطيب</span></div></div><div class="b"><b>إزاي تدخل في الروتين</b><p>بعد الغسول وقبل المرطب. لو بتستخدمي أكتر من منتج، اتبعي الترتيب المكتوب على العلبة. الصبح لازم واقي شمس فوقه.</p></div><div class="b"><b>خد بالك</b><p>التركيز العالي مش أحسن لكل بشرة. البشرة الحساسة ممكن تتهيج من التركيزات العالية — ابدئي مرة في اليوم، ولو حسيتي حرقة أو احمرار وقفي. ولو عندك مشكلة جلدية، دي حاجة الدكتور مش الصفحة.</p></div></div></section>
 <figure class="ph"><img src="/img/niacinamide-10658350.jpg" alt="بشرة وجه بإضاءة ناعمة — صورة توضيحية" width="560" height="700" loading="lazy"></figure>
 <div class="tablearea">
-<div class="cmpwrap"><table class="cmp"><thead><tr><th>المنتج</th><th>البلد</th><th>التركيز</th><th>الحجم</th><th>السعر</th><th>سعر المللي</th></tr></thead><tbody><tr><td class="pname"><img class="thumb" src="/img/475.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-475/">إيفا سكين كلينيك نياسيناميد</a></td><td>مصري</td><td class="unknown">مش معلن</td><td>٣٠ مل</td><td><span class="offers"><bdi>٢٤٣</bdi> ج.م <span class="st">إيفا شوب</span><br><bdi>٢٧٠</bdi> ج.م <span class="st">أوكسجين</span></span></td><td class="per">٨.١٠ ج.م</td></tr><tr><td class="pname"><img class="thumb" src="/img/620.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-620/">ذا أورديناري نياسيناميد + زنك</a></td><td>مستورد</td><td>١٠٪ + زنك ١٪</td><td>٣٠ مل</td><td><span class="offers"><bdi>٥٩٩</bdi> ج.م <span class="st">جوميا</span><span class="note">باقي وحدات</span><br><bdi>٦٠٠</bdi> ج.م <span class="st">أوكسجين</span></span></td><td class="per">١٩.٩٧ ج.م</td></tr><tr><td class="pname"><img class="thumb" src="/img/292.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-292/">نيتروجينا هيدرو بوست نياسيناميد</a></td><td>مستورد</td><td>١٠٪</td><td>٣٠ مل</td><td><span class="offers"><bdi>٦٩٠</bdi> ج.م <span class="st">العزبي</span></span></td><td class="per">٢٣ ج.م</td></tr></tbody></table></div>
-<div class="cards"><div class="pcard"><div class="top"><img src="/img/475.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-475/">إيفا سكين كلينيك نياسيناميد</a></div><dl><dt>البلد</dt><dd>مصري</dd><dt>التركيز</dt><dd class="unknown">مش معلن</dd><dt>الحجم</dt><dd>٣٠ مل</dd><dt>السعر</dt><dd class="pr"><div><bdi>٢٤٣</bdi> ج.م <span class="st">إيفا شوب</span></div><div><bdi>٢٧٠</bdi> ج.م <span class="st">أوكسجين</span></div></dd><dt>سعر المللي</dt><dd>٨.١٠ ج.م</dd></dl></div><div class="pcard"><div class="top"><img src="/img/620.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-620/">ذا أورديناري نياسيناميد + زنك</a></div><dl><dt>البلد</dt><dd>مستورد</dd><dt>التركيز</dt><dd>١٠٪ + زنك ١٪</dd><dt>الحجم</dt><dd>٣٠ مل</dd><dt>السعر</dt><dd class="pr"><div><bdi>٥٩٩</bdi> ج.م <span class="st">جوميا</span><span class="note">باقي وحدات</span></div><div><bdi>٦٠٠</bdi> ج.م <span class="st">أوكسجين</span></div></dd><dt>سعر المللي</dt><dd>١٩.٩٧ ج.م</dd></dl></div><div class="pcard"><div class="top"><img src="/img/292.jpg" alt="" width="44" height="44" loading="lazy"><a href="/p-292/">نيتروجينا هيدرو بوست نياسيناميد</a></div><dl><dt>البلد</dt><dd>مستورد</dd><dt>التركيز</dt><dd>١٠٪</dd><dt>الحجم</dt><dd>٣٠ مل</dd><dt>السعر</dt><dd class="pr"><div><bdi>٦٩٠</bdi> ج.م <span class="st">العزبي</span></div></dd><dt>سعر المللي</dt><dd>٢٣ ج.م</dd></dl></div></div>
+<div class="cmpwrap"><table class="cmp"><thead><tr><th>المنتج</th><th>البلد</th><th>التركيز</th><th>الحجم</th><th>السعر</th><th>سعر المللي</th></tr></thead><tbody><tr><td class="pname"><img class="thumb" src="/img/475.jpg" alt="إيفا سكين كلينيك نياسيناميد" width="44" height="44" loading="lazy"><a href="/p-475/">إيفا سكين كلينيك نياسيناميد</a></td><td>مصري</td><td class="unknown">مش معلن</td><td>٣٠ مل</td><td><span class="offers"><bdi>٢٤٣</bdi> ج.م <span class="st">إيفا شوب</span><br><bdi>٢٧٠</bdi> ج.م <span class="st">أوكسجين</span></span></td><td class="per">٨.١٠ ج.م</td></tr><tr><td class="pname"><img class="thumb" src="/img/620.jpg" alt="ذا أورديناري نياسيناميد + زنك" width="44" height="44" loading="lazy"><a href="/p-620/">ذا أورديناري نياسيناميد + زنك</a></td><td>مستورد</td><td>١٠٪ + زنك ١٪</td><td>٣٠ مل</td><td><span class="offers"><bdi>٥٩٩</bdi> ج.م <span class="st">جوميا</span><span class="note">باقي وحدات</span><br><bdi>٦٠٠</bdi> ج.م <span class="st">أوكسجين</span></span></td><td class="per">١٩.٩٧ ج.م</td></tr><tr><td class="pname"><img class="thumb" src="/img/292.jpg" alt="نيتروجينا هيدرو بوست نياسيناميد" width="44" height="44" loading="lazy"><a href="/p-292/">نيتروجينا هيدرو بوست نياسيناميد</a></td><td>مستورد</td><td>١٠٪</td><td>٣٠ مل</td><td><span class="offers"><bdi>٦٩٠</bdi> ج.م <span class="st">العزبي</span></span></td><td class="per">٢٣ ج.م</td></tr></tbody></table></div>
+<div class="cards"><div class="pcard"><div class="top"><img src="/img/475.jpg" alt="إيفا سكين كلينيك نياسيناميد" width="44" height="44" loading="lazy"><a href="/p-475/">إيفا سكين كلينيك نياسيناميد</a></div><dl><dt>البلد</dt><dd>مصري</dd><dt>التركيز</dt><dd class="unknown">مش معلن</dd><dt>الحجم</dt><dd>٣٠ مل</dd><dt>السعر</dt><dd class="pr"><div><bdi>٢٤٣</bdi> ج.م <span class="st">إيفا شوب</span></div><div><bdi>٢٧٠</bdi> ج.م <span class="st">أوكسجين</span></div></dd><dt>سعر المللي</dt><dd>٨.١٠ ج.م</dd></dl></div><div class="pcard"><div class="top"><img src="/img/620.jpg" alt="إيفا سكين كلينيك نياسيناميد" width="44" height="44" loading="lazy"><a href="/p-620/">ذا أورديناري نياسيناميد + زنك</a></div><dl><dt>البلد</dt><dd>مستورد</dd><dt>التركيز</dt><dd>١٠٪ + زنك ١٪</dd><dt>الحجم</dt><dd>٣٠ مل</dd><dt>السعر</dt><dd class="pr"><div><bdi>٥٩٩</bdi> ج.م <span class="st">جوميا</span><span class="note">باقي وحدات</span></div><div><bdi>٦٠٠</bdi> ج.م <span class="st">أوكسجين</span></div></dd><dt>سعر المللي</dt><dd>١٩.٩٧ ج.م</dd></dl></div><div class="pcard"><div class="top"><img src="/img/292.jpg" alt="إيفا سكين كلينيك نياسيناميد" width="44" height="44" loading="lazy"><a href="/p-292/">نيتروجينا هيدرو بوست نياسيناميد</a></div><dl><dt>البلد</dt><dd>مستورد</dd><dt>التركيز</dt><dd>١٠٪</dd><dt>الحجم</dt><dd>٣٠ مل</dd><dt>السعر</dt><dd class="pr"><div><bdi>٦٩٠</bdi> ج.م <span class="st">العزبي</span></div></dd><dt>سعر المللي</dt><dd>٢٣ ج.م</dd></dl></div></div>
 </div>
 </div>
 <p class="more">فيه متاجر تانية لكل منتج — اللينك على اسم المنتج.</p><p class="disc">التركيز زي ما هو معلن على صفحة البراند أو المتجر — و«مش معلن» معناها إن الرقم مش منشور، مش إن المنتج مفيهوش المادة. دي أسعار ومعلومات، مش نصيحة طبية.</p>
@@ -227,6 +352,6 @@ bdi{unicode-bidi:isolate}
 <ul class="links"><li><a href="/p-475/">صفحة إيفا سكين كلينيك نياسيناميد</a></li><li><a href="/p-620/">صفحة ذا أورديناري نياسيناميد + زنك</a></li><li><a href="/p-292/">صفحة نيتروجينا هيدرو بوست نياسيناميد</a></li><li><a href="/brand-eva/">كل منتجات إيفا</a></li><li><a href="/brand-the-ordinary/">كل منتجات ذا أورديناري</a></li><li><a href="/brand-neutrogena/">كل منتجات نيتروجينا</a></li></ul>
 </div>
 <div class="closing"><b>بكام؟</b> — أسعار العناية بالبشرة والشعر في مصر، من المتاجر المصرية. آخر فحص للأسعار: ٣١ ديسمبر ٢٠٢٦.</div>
-</div></div>
+<p class="jforce"><a href="https://jforce.jumia.com.eg/s/56mL5RS" rel="sponsored noopener" target="_blank" data-aff="jforce">بتشتري من جوميا؟ <b>ادخل من هنا وادعم بكام</b></a><span> — أي شراء خلال ٢٤ ساعة من اللينك بيرجع لنا نسبة، والسعر اللي بتدفعه مش بيتغير.</span></p></div></div>
 </body>
 </html>
