@@ -6541,7 +6541,7 @@
   "ptn": "327",
   "lb": "آخر سعر شفناه:",
   "sn": "نون",
-  "av": "متوفر: نون 327 · أوكسجين 600 · جوميا 602.1",
+  "av": "متوفر: نون 327 · أوكسجين 600 · جوميا 999",
   "ck": "مفيش متجر اتفحص في ٣١ ديسمبر ٢٠٢٦ · آخر فحص: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
@@ -6549,7 +6549,7 @@
   "cat": "العناية بالبشرة",
   "concerns": "",
   "stores": "noon oxygen jumia",
-  "gap": 275.1
+  "gap": 672.0
  },
  {
   "n": 589,
@@ -8636,20 +8636,20 @@
   "img": "/img/603.jpg",
   "name": "واقي شمس بيوتي أوف جوزون Relief Sun Aqua-Fresh Rice + B5 SPF50+ PA++++ 50ml",
   "sub": "بيوتي أوف جوزون · العناية بالبشرة · 50 ml",
-  "price": 599.0,
-  "pt": "599 ج.م",
-  "ptn": "599",
+  "price": 750.0,
+  "pt": "750 ج.م",
+  "ptn": "750",
   "lb": "آخر سعر شفناه:",
-  "sn": "جوميا",
-  "av": "متوفر: جوميا 599 · نون 750 · أوكسجين 1200",
+  "sn": "نون",
+  "av": "متوفر: نون 750 · 10.8 880 · أوكسجين 1200",
   "ck": "<span class=\"ok\" role=\"img\" aria-label=\"الأسعار اتأكدت في ٣١ ديسمبر ٢٠٢٦\">&#10003;</span> اتفحص في ٣١ ديسمبر ٢٠٢٦: بعض المتاجر اللي بتبيعه · الباقي آخر فحص لهم: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
   "nameNorm": "واقي شمس بيوتي اوف جوزون relief sun aqua-fresh rice + b5 spf50+ pa++++ 50ml beauty of joseon relief sun aqua-fresh rice + b5 spf50+ pa++++ بيوتي اوف جوزون 50 ml beauty of joseon",
   "cat": "العناية بالبشرة",
   "concerns": "واقي شمس",
-  "stores": "jumia noon oxygen",
-  "gap": 601.0
+  "stores": "noon 108 oxygen",
+  "gap": 450.0
  },
  {
   "n": 630,
@@ -9985,15 +9985,15 @@
   "ptn": "1417",
   "lb": "آخر سعر شفناه:",
   "sn": "نون",
-  "av": "متوفر: نون 1417 · سيف 1635 · أوكسجين 1980",
+  "av": "متوفر: نون 1417 · سيف 1635 · أوكسجين 1980 · العزبي 2010",
   "ck": "<span class=\"ok\" role=\"img\" aria-label=\"الأسعار اتأكدت في ٣١ ديسمبر ٢٠٢٦\">&#10003;</span> اتفحص في ٣١ ديسمبر ٢٠٢٦: بعض المتاجر اللي بتبيعه · الباقي آخر فحص لهم: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
   "nameNorm": "شامبو كريستاس نيوتريتيف باين ساتين ريش 250 مل kerastase nutritive bain satin riche shampoo 250ml كريستاس 250ml kerastase",
   "cat": "العناية بالشعر",
   "concerns": "",
-  "stores": "noon seif oxygen",
-  "gap": 563.0
+  "stores": "noon seif oxygen ezaby",
+  "gap": 593.0
  },
  {
   "n": 291,
@@ -10279,14 +10279,14 @@
   "ptn": "2247.46",
   "lb": "آخر سعر شفناه:",
   "sn": "نون",
-  "av": "متوفر: نون 2247.46 · جوميا 2700 · أوكسجين 3080",
+  "av": "متوفر: نون 2247.46 · جوميا 2700 · العزبي 3000 · أوكسجين 3080",
   "ck": "مفيش متجر اتفحص في ٣١ ديسمبر ٢٠٢٦ · آخر فحص: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
   "nameNorm": "سيروم كريستاس نيوتريتيف 8 ساعات الليلي 90 مل kerastase nutritive 8h leave-in night serum with plant-based proteins & niacinamide for dry hair, 90 ml كريستاس 90ml",
   "cat": "العناية بالشعر",
   "concerns": "",
-  "stores": "noon jumia oxygen",
+  "stores": "noon jumia ezaby oxygen",
   "gap": 832.54
  },
  {
