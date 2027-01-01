@@ -1,28 +1,13 @@
 [
  {
   "n": 1,
-  "store": "jumia",
-  "checked": "2026-12-26"
- },
- {
-  "n": 1,
   "store": "noon",
   "checked": "2026-12-30"
  },
  {
   "n": 2,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 2,
   "store": "noon",
   "checked": "2026-12-30"
- },
- {
-  "n": 3,
-  "store": "jumia",
-  "checked": "2026-12-27"
  },
  {
   "n": 3,
@@ -36,18 +21,8 @@
  },
  {
   "n": 4,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 4,
   "store": "noon",
   "checked": "2026-12-30"
- },
- {
-  "n": 5,
-  "store": "jumia",
-  "checked": "2026-12-27"
  },
  {
   "n": 5,
@@ -58,11 +33,6 @@
   "n": 5,
   "store": "eva",
   "checked": "2026-12-30"
- },
- {
-  "n": 6,
-  "store": "jumia",
-  "checked": "2026-12-26"
  },
  {
   "n": 6,
@@ -78,11 +48,6 @@
   "n": 7,
   "store": "seif",
   "checked": "2026-12-30"
- },
- {
-  "n": 8,
-  "store": "jumia",
-  "checked": "2026-12-28"
  },
  {
   "n": 8,
@@ -101,11 +66,6 @@
  },
  {
   "n": 10,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 10,
   "store": "noon",
   "checked": "2026-12-30"
  },
@@ -116,23 +76,8 @@
  },
  {
   "n": 11,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 11,
   "store": "noon",
   "checked": "2026-12-30"
- },
- {
-  "n": 12,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 13,
-  "store": "jumia",
-  "checked": "2026-12-28"
  },
  {
   "n": 13,
@@ -151,27 +96,12 @@
  },
  {
   "n": 15,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 15,
   "store": "eva",
   "checked": "2026-12-30"
  },
  {
   "n": 16,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 16,
   "store": "noon",
-  "checked": "2026-12-30"
- },
- {
-  "n": 17,
-  "store": "jumia",
   "checked": "2026-12-30"
  },
  {
@@ -201,11 +131,6 @@
  },
  {
   "n": 19,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 19,
   "store": "eva",
   "checked": "2026-12-30"
  },
@@ -213,11 +138,6 @@
   "n": 19,
   "store": "noon",
   "checked": "2026-12-30"
- },
- {
-  "n": 20,
-  "store": "jumia",
-  "checked": "2026-12-27"
  },
  {
   "n": 20,
@@ -231,11 +151,6 @@
  },
  {
   "n": 22,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 22,
   "store": "noon",
   "checked": "2026-12-30"
  },
@@ -246,11 +161,6 @@
  },
  {
   "n": 23,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 23,
   "store": "noon",
   "checked": "2026-12-30"
  },
@@ -258,16 +168,6 @@
   "n": 24,
   "store": "noon",
   "checked": "2026-12-30"
- },
- {
-  "n": 25,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 26,
-  "store": "jumia",
-  "checked": "2026-12-27"
  },
  {
   "n": 26,
@@ -291,18 +191,8 @@
  },
  {
   "n": 29,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 29,
   "store": "eva",
   "checked": "2026-12-30"
- },
- {
-  "n": 30,
-  "store": "jumia",
-  "checked": "2026-12-27"
  },
  {
   "n": 30,
@@ -326,11 +216,6 @@
  },
  {
   "n": 34,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 34,
   "store": "eva",
   "checked": "2026-12-30"
  },
@@ -346,18 +231,8 @@
  },
  {
   "n": 36,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 36,
   "store": "noon",
   "checked": "2026-12-24"
- },
- {
-  "n": 37,
-  "store": "jumia",
-  "checked": "2026-12-27"
  },
  {
   "n": 37,
@@ -366,28 +241,13 @@
  },
  {
   "n": 38,
-  "store": "jumia",
-  "checked": "2026-12-28"
- },
- {
-  "n": 38,
   "store": "noon",
   "checked": "2026-12-24"
  },
  {
   "n": 39,
-  "store": "jumia",
-  "checked": "2026-12-26"
- },
- {
-  "n": 39,
   "store": "noon",
   "checked": "2026-12-30"
- },
- {
-  "n": 40,
-  "store": "jumia",
-  "checked": "2026-12-26"
  },
  {
   "n": 40,
@@ -401,18 +261,8 @@
  },
  {
   "n": 41,
-  "store": "jumia",
-  "checked": "2026-12-28"
- },
- {
-  "n": 41,
   "store": "noon",
   "checked": "2026-12-30"
- },
- {
-  "n": 42,
-  "store": "jumia",
-  "checked": "2026-12-28"
  },
  {
   "n": 42,
@@ -421,18 +271,8 @@
  },
  {
   "n": 43,
-  "store": "jumia",
-  "checked": "2026-12-26"
- },
- {
-  "n": 43,
   "store": "noon",
   "checked": "2026-12-30"
- },
- {
-  "n": 44,
-  "store": "jumia",
-  "checked": "2026-12-26"
  },
  {
   "n": 44,
@@ -441,28 +281,13 @@
  },
  {
   "n": 45,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 45,
   "store": "noon",
   "checked": "2026-12-30"
  },
  {
   "n": 46,
-  "store": "jumia",
-  "checked": "2026-12-25"
- },
- {
-  "n": 46,
   "store": "noon",
   "checked": "2026-12-30"
- },
- {
-  "n": 47,
-  "store": "jumia",
-  "checked": "2026-12-27"
  },
  {
   "n": 47,
@@ -486,18 +311,8 @@
  },
  {
   "n": 49,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 49,
   "store": "noon",
   "checked": "2026-12-30"
- },
- {
-  "n": 50,
-  "store": "jumia",
-  "checked": "2026-12-27"
  },
  {
   "n": 50,
@@ -506,18 +321,8 @@
  },
  {
   "n": 51,
-  "store": "jumia",
-  "checked": "2026-12-27"
- },
- {
-  "n": 51,
   "store": "noon",
   "checked": "2026-12-30"
- },
- {
-  "n": 52,
-  "store": "jumia",
-  "checked": "2026-12-27"
  },
  {
   "n": 52,
@@ -1272,6 +1077,11 @@
  {
   "n": 215,
   "store": "oxygen",
+  "checked": "2026-12-28"
+ },
+ {
+  "n": 215,
+  "store": "pazarnaa",
   "checked": "2026-12-28"
  },
  {
@@ -2382,6 +2192,11 @@
  {
   "n": 620,
   "store": "oxygen",
+  "checked": "2026-12-28"
+ },
+ {
+  "n": 620,
+  "store": "pazarnaa",
   "checked": "2026-12-28"
  },
  {
