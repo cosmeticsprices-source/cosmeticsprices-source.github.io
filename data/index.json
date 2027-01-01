@@ -871,14 +871,14 @@
   "ptn": "67",
   "lb": "السعر:",
   "sn": "10.8",
-  "av": "متوفر: 10.8 67 · العزبي 75 · إيفا شوب 76.5",
+  "av": "متوفر: 10.8 67 · أوكسجين 75 · العزبي 75 · إيفا شوب 76.5",
   "ck": "&#10003; آخر فحص للأسعار: ١ يناير ٢٠٢٧ · وأقدم سعر مسجّل: ٣٠ ديسمبر ٢٠٢٦",
   "reel_ok": false,
   "stock": "",
   "nameNorm": "بلسم شفايف ايفا سينسز فانيليا وجوز الهند 4 جم eva skin care senses lip balm – vanilla coconut 4gm ايفا 4g eva",
   "cat": "العناية بالبشرة",
   "concerns": "",
-  "stores": "108 ezaby eva",
+  "stores": "108 oxygen ezaby eva",
   "gap": 9.5
  },
  {
@@ -1340,7 +1340,7 @@
   "nameNorm": "مقشر جسم ايفا ناتشورال جلو 250 جم eva natural glow body scrub 250g ايفا 250g eva",
   "cat": "العناية بالبشرة",
   "concerns": "تفتيح",
-  "stores": "jumia jumia jumia oxygen",
+  "stores": "jumia jumia jumia jumia",
   "gap": 39.0
  },
  {
@@ -9825,27 +9825,6 @@
   "cat": "العناية بالبشرة",
   "concerns": "",
   "stores": "noon",
-  "gap": 0
- },
- {
-  "n": 172,
-  "href": "/p-172/",
-  "img": "/img/172.jpg",
-  "name": "ماسك كيراستاس ريزيستانس باين ثيرابيست 250 مل",
-  "sub": "كيراستاس · العناية بالشعر · 250ml",
-  "price": 1260.0,
-  "pt": "1260 ج.م",
-  "ptn": "1260",
-  "lb": "السعر:",
-  "sn": "10.8",
-  "av": "",
-  "ck": "&#10003; آخر فحص للأسعار: ١ يناير ٢٠٢٧",
-  "reel_ok": false,
-  "stock": "",
-  "nameNorm": "ماسك كيراستاس ريزيستانس باين ثيرابيست 250 مل kerastase resistance bain thérapiste hair mask 250 ml كيراستاس 250ml kerastase",
-  "cat": "العناية بالشعر",
-  "concerns": "",
-  "stores": "108",
   "gap": 0
  },
  {
