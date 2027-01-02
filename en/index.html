@@ -154,6 +154,49 @@ display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;box-shado
 .lbtn.ghost{border-style:solid;color:var(--ink2)}
 bdi{unicode-bidi:isolate}
 @media(max-width:480px){nav.site, .site{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:2px;margin:14px 0 4px}nav.site a, .site a{flex:0 0 auto;padding:10px 9px;font-size:14px}nav.site::-webkit-scrollbar, .site::-webkit-scrollbar{display:none}}
+/*home-v3*/
+html,:root{background:#F4EFEC}
+body.home{background:#F4EFEC}
+body.home .card{background:#F4EFEC;border-color:#E6E0DB}
+.hp-h1{font-size:24px;font-weight:900;line-height:1.4;margin:10px 0 8px;color:#1C1A19}
+.hp-sub{font-size:13.5px;line-height:1.75;color:#6B6560;margin:0 0 14px}
+.catgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 6px}
+.cattile{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px;background:#fff;
+  border:1px solid #E6E0DB;border-radius:16px;text-decoration:none;box-shadow:none}
+.catimg{display:grid;place-items:center;width:100%;aspect-ratio:1/1;padding:10%;background:#fff;border-radius:12px}
+.catimg img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.catname{font-size:13px;font-weight:800;color:#1C1A19}
+#results{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.bar{justify-content:flex-start}
+.hsec{grid-column:1/-1;display:block;margin:34px 0 0}
+.hsec-t{font-size:18px;font-weight:900;color:#1C1A19;margin:0 0 12px}
+.hgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+.hgrid.two{grid-template-columns:repeat(2,1fr)}
+.tile{display:flex;flex-direction:column;gap:10px;padding:12px;background:#fff;border:1px solid #E6E0DB;
+  border-radius:16px;box-shadow:none;text-decoration:none}
+.tile-img{display:grid;place-items:center;width:100%;aspect-ratio:1/1;padding:10%;background:#fff;border-radius:12px}
+.tile-img img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.tile-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  font-size:14px;font-weight:600;line-height:1.5;min-height:2.9em;color:#1C1A19;text-decoration:none}
+.tile-price{display:flex;align-items:baseline;gap:5px;margin:auto 0 0;flex-wrap:nowrap;white-space:nowrap}
+.tile-price b{font-size:24px;font-weight:800;color:#0B6F66;font-variant-numeric:tabular-nums}
+.tile-price span{font-size:12px;color:#6B6560;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#results .res{border:1px solid #E6E0DB;border-radius:16px;background:#fff;box-shadow:none}
+@media(min-width:720px){
+  .hgrid,#results{gap:16px}
+  .hgrid{grid-template-columns:repeat(3,1fr)}
+  .tile-price b{font-size:28px}
+  .hp-h1{font-size:30px}
+}
+@media(min-width:720px){
+  html body .wrap{max-width:720px}
+}
+@media(min-width:1000px){
+  html body .wrap{max-width:1120px}
+  .catgrid{grid-template-columns:repeat(6,1fr)}
+  .hgrid{grid-template-columns:repeat(4,1fr)}
+  .hsec{margin-top:48px}
+}
 
 .langsw{float:inline-end;font-size:12.5px;font-weight:700;color:var(--teal);border:1px solid var(--line);border-radius:999px;padding:6px 12px;text-decoration:none;background:#fff}</style>
 <style id="v2">/* بكام؟ — الشكل الجديد v2: روز #A63E63 أكسنت · ورد فاتح #F7E4E9 للأسطح · تيل #0B6F66 للسعر بس */
